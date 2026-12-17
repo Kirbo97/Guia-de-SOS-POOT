@@ -1,0 +1,95 @@
+/* ********************************* */
+/*  Diseños para Mobiles (426 x 790) */
+/* ********************************* */
+
+/*Con la linea para que se adapte a la pantalla en la que se encuentra, el tamaño para el Movil es (max-width:426px), sin es linea el tamaño para Movil es (max-width:980px)*/
+
+/* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono */
+@media screen and (max-width: 600px) and (orientation: portrait), screen and (max-width: 900px) and (orientation: landscape) {
+
+    /* **************************** */
+    /* #region Diseños Actividades  */
+    /* **************************** */
+
+    .cont_box_menu { 
+        align-items: center !important;
+        column-gap: 25px !important;
+        row-gap: 10px !important;
+        justify-content: space-between !important;
+        margin-bottom: 10px !important;
+    }
+
+    .box_menu { max-width:70px !important; }
+    
+    div .box_menu { 
+        margin: 0 !important; 
+        text-align: center !important; 
+    }
+    
+    .box_menu a.hiper { font-size: 9px !important; }
+    /* #endregion */
+    /* **************************** */
+
+    /* ***************** */
+    /* #region Cultivos  */
+    /* ***************** */
+
+    div.td_objetos p { margin: 0 !important;}
+
+    .pag_cult table tr:nth-child(1) th  { font-size: 7px !important; }
+
+    .pag_cult table tr th:nth-child(1), .pag_cult table tr th:nth-child(5),
+    .pag_cult table tr th:nth-child(6) {
+        width: auto !important;
+    }
+
+    .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: 7px !important; }
+
+    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6.5px !important; }
+    
+    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
+    .pag_cult table tr td:nth-child(1) p b, .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
+        font-size: 7px !important;
+    }
+    /* #endregion */
+    /* ***************** */
+
+    /* ************** */
+    /* #region Pesca  */
+    /* ************** */
+
+    .pag_pesc table tr th { font-size: 7px !important; }
+
+    .cebos tr:nth-child(1) td, .cebos tr:nth-child(2) td, .cebos tr:nth-child(4) td, .cebos tr:nth-child(5) td { text-align: center !important; }
+
+    .pesc_guard tr th:nth-child(1) { width: 45px !important; }
+
+    .pesc_guard tr td:nth-child(5) img {
+        width:20px !important;
+        height: 20px !important;
+    }
+
+    /* #endregion */
+    /* ************** */
+
+    
+}
+
+/* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono y que este en vertical*/
+@media screen and (max-height:600px) and (orientation:landscape) {
+
+    /* **************************** */
+    /* #region Diseños Actividades  */
+    /* ************************************** */
+
+    .cont_box_menu { padding: 0 5px !important; }
+
+    .box_menu { max-width:100px !important; }
+    
+    .box_menu a.hiper { font-size: 12px !important; }
+    /* #endregion */
+    /* **************************** */
+
+
+    
+}
