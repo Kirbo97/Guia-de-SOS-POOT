@@ -1,43 +1,43 @@
 /* ************************************************************** */
-/*  Funciones para desplasar el contenido de la caja por botones  */
+/*  Funciones para desplazar el contenido de la caja por botones  */
 /* ************************************************************** */
 
 // Función para desplazar el contenido de la caja de personajes
-function Scrollbutton(tip_bot,tip_Scrol){ 
+function Scrollbutton(tip_bot,tip_Scroll){ 
     var caja;
-    var salto_movile;
+    var salto_móvil;
     var salto_comp;
 
-    if (tip_Scrol==="Scrol_aldeanos"){
+    if (tip_Scroll==="Scroll_aldeanos"){
         caja = document.getElementById("boxsort");
-        salto_movile = 181;
+        salto_móvil = 181;
         salto_comp = 260.05;
     }
 
 
-    if (tip_Scrol==="Scrol_DLC"){
+    if (tip_Scroll==="Scroll_DLC"){
         caja = document.getElementById("boxsort_Aldeano_DLC");
-        salto_movile = 270;
+        salto_móvil = 270;
         salto_comp = 325;
     }
 
 
-    if (caja) { desplasar(tip_bot, caja, salto_movile, salto_comp); }
+    if (caja) { desplazar(tip_bot, caja, salto_móvil, salto_comp); }
 }
 
 // Función para el desplazamiento del contenido de la caja
-function desplasar(tip_bot, caja, salto_movile, salto_comp) {
+function desplazar(tip_bot, caja, salto_móvil, salto_comp) {
 
     var anchoVentana = window.innerWidth;
         
-    if (anchoVentana <= 980) { // desplasamiento para cuando es  el movile
+    if (anchoVentana <= 980) { // desplazamiento para cuando es  el mobile
         if (tip_bot === 'arriba') {
-            caja.scrollTop -= salto_movile;
+            caja.scrollTop -= salto_móvil;
         } else if (tip_bot === 'abajo') {
-            caja.scrollTop += salto_movile;
+            caja.scrollTop += salto_móvil;
         }
             
-    } else if (anchoVentana > 980) { // desplasamiento para cuando es la computadora
+    } else if (anchoVentana > 980) { // desplazamiento para cuando es la computadora
         if (tip_bot === 'arriba') {
             caja.scrollTop -= salto_comp;
         } else if (tip_bot === 'abajo') {
@@ -47,7 +47,7 @@ function desplasar(tip_bot, caja, salto_movile, salto_comp) {
 }  
 
 var currentTable = 1;
-// Función para mostrar el contenido adecuado según la procesadora seleccionada (Seccion de Victor)
+// Función para mostrar el contenido adecuado según la procesadora seleccionada (Sección de Victor)
 function ScrollbuttonVictor(direction) {
     // Ocultar la tabla actual
     document.getElementById('tv' + currentTable).style.display = 'none';
@@ -64,7 +64,7 @@ function ScrollbuttonVictor(direction) {
 }
 
 var Tablarecom = 1;
-// Función para mostrar el contenido adecuado según la procesadora seleccionada (Seccion de recompensa)
+// Función para mostrar el contenido adecuado según la procesadora seleccionada (Sección de recompensa)
 function ScrollbuttonRecom(direc) {
     // Ocultar la tabla actual
     document.getElementById('tr' + Tablarecom).style.display = 'none';
@@ -89,7 +89,7 @@ var cant_cult_Setas = 1;
 var cant_cult_Cosechas = 1;
 var cant_cult_Arboles = 1;
 var cant_cult_Flores = 1;
-// Función para mostrar el contenido adecuado según la procesadora seleccionada (Seccion de Victor)
+// Función para mostrar el contenido adecuado según la procesadora seleccionada (Sección de Victor)
 function ScrollbuttonCultivos(direction) {
 
     var separador = direction.split(",");
@@ -159,7 +159,7 @@ function ScrollbuttonCultivos(direction) {
 }
 
 /* *********************************************************** */
-/*  Funciones para que aparesca el scrol cuando sea nesesario  */
+/*  Funciones para que aparezca el scroll cuando sea necesario  */
 /* *********************************************************** */
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -175,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 /* ****************************************************** */
-/*  Funciones para editar la tabla acorde de la estacion  */
+/*  Funciones para editar la tabla acorde de la estación  */
 /* ****************************************************** */
 
 function cambiarTemporada(num){ cambiar(num,0); }
@@ -185,8 +185,8 @@ function cambiarTemporada_mascota(num){ cambiar(num,1); }
 function cambiar_lista(num,x){ cambiar_pag_peces(num,1,x); }
 
 function cambiar(num,i){
-    let encabezado = document.getElementById("estacion");
-    let titulo = document.getElementById("tituloEstacion");
+    let encabezado = document.getElementById("estación");
+    let titulo = document.getElementById("TituloEstación");
 
     for(i;i<=4;i++){ document.getElementById("calendario"+i).style.display="none"; }
     document.getElementById("calendario"+num).style.display="block";
@@ -237,7 +237,7 @@ function cambiar_pag_peces(num,i,x) {
 // Función para cerrar el dialog
 function cerrarDialog(tip) { 
 
-    // Valida cual seccion estoy para cerar los details que se quedaron abierto
+    // Valida cual sección estoy para cerrar los details que se quedaron abierto
     if(tip==='PRO9'){
         var arreglo = ['cultNorma','cultMuta','flores']
 
@@ -263,7 +263,7 @@ function mostrarContenido(tipo) {
     
             contenidos.forEach(function(contenido) { contenido.style.display = 'none'; });
             
-        let partes = tipo.split(","); // creo un arreglo a partir de la frase (cada caracter tendra su propia celda) para cambiar las casillas requeridas
+        let partes = tipo.split(","); // creo un arreglo a partir de la frase (cada carácter tendrá su propia celda) para cambiar las casillas requeridas
             
         // Mostrar el contenido correspondiente al tipo de procesadora
         if (partes[0] === 'normal') {
@@ -281,7 +281,7 @@ function mostrarContenido(tipo) {
     dialog.showModal();
 }   
 
-// Función para calcular y ajustar el ancho de los dialog que contiene los eventos (Seccion de eventos de los personajes)
+// Función para calcular y ajustar el ancho de los dialog que contiene los eventos (Sección de eventos de los personajes)
 function Cal_tabla(tip_lis_btn) {
 
     // Obtener el ancho de la ventana
@@ -303,7 +303,7 @@ function Cal_tabla(tip_lis_btn) {
     }
 }
 
-// Función para calcular y ajustar el ancho de los dialog que contiene los eventos (Seccion de eventos de los personajes)
+// Función para calcular y ajustar el ancho de los dialog que contiene los eventos (Sección de eventos de los personajes)
 function Cal_intro(tip_intr) {
 
     // Obtener el ancho de la ventana
@@ -328,13 +328,13 @@ function Cal_intro(tip_intr) {
 if (window.location.pathname.includes("Personajes/")) {
 
     // Definir el array con los valores de los ids
-    var estado = ["fasina", "encanta", "gusta"];
+    var estado = ["fascina", "encanta", "gusta"];
 
     // Obtener el ancho de la ventana
     var TipoVent = window.innerWidth;
 
-    // valido si la pagina en la que estoy es una que no tiene tabla de regalos porque si no lo tiene termina el proseso
-    if(window.location.pathname.includes("/jugador") || window.location.pathname.includes("/Espiritu") || window.location.pathname.includes("/Duendes") ){ 
+    // valido si la pagina en la que estoy es una que no tiene tabla de regalos porque si no lo tiene termina el proceso
+    if(window.location.pathname.includes("/jugador") || window.location.pathname.includes("/Espíritu") || window.location.pathname.includes("/Duendes") ){ 
         var repetir=0; 
     } else { var repetir=3; }
  
@@ -344,11 +344,11 @@ if (window.location.pathname.includes("Personajes/")) {
         // Obtener el elemento <div> con id "regalos"
         var elemento = document.getElementById("regalos"+ (i + 1));
 
-        // Si el ancho de la ventana es menor o igual a 980px y el ancho de la tabla es mayor a 810px (Movile)
+        // Si el ancho de la ventana es menor o igual a 980px y el ancho de la tabla es mayor a 810px (Mobile)
         if(TipoVent <= 980) { var num =  3272; } else { var num =  3282; }
 
         
-        // Si la altura del div es menor a 2587px ayadira una clase pero si lo supera añadira dos clases
+        // Si la altura del div es menor a 2587px añadirá una clase pero si lo supera añadirá dos clases
         if (elemento.offsetHeight <= num) { 
             elemento.classList.add('cont_obj_regalo');
         } else {

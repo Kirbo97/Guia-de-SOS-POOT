@@ -10,7 +10,7 @@ async function loadHTML(id, file) {
     document.getElementById(id).innerHTML = data;
 }
 
-async function cargarAnimacion() {
+async function CargarAnimación() {
     return new Promise(function (resolve) {
         const imagen = new Image();
         imagen.src = "/Guia-de-SOS-POOT/IMG/Carga.png";
@@ -32,17 +32,17 @@ async function cargarPagina() {
 
     await loadHTML("loading","/Guia-de-SOS-POOT/Estructura/carga.html");
 
-    await cargarAnimacion();
+    await CargarAnimación();
 
     await Promise.all([
         loadHTML("nav","/Guia-de-SOS-POOT/Estructura/nav.html"),
         loadHTML("footer","/Guia-de-SOS-POOT/Estructura/footer.html")
     ]);
 
-    const imagenes = document.images;
+    const imágenes = document.images;
 
     await Promise.all(
-        Array.from(imagenes).map(function (imagen) {
+        Array.from(imágenes).map(function (imagen) {
 
             if (imagen.complete) { return Promise.resolve(); }
 
