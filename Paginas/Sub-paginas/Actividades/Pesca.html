@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="es"> 
     <head>
-        <meta charset="UTF-8">   <!-- Para usar la escritura latina -->
-        <title>Guia de pesca de SOS-POOT</title> 
-        <meta name="origen" content="La informacion y parte de los diseños de la pagina pertenesen a Ushi No Tane, pero la representacion de la informacion traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
-        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Style.css" type="text/css" />
+        <meta charset="UTF-8"> <!-- Para usar la escritura latina -->
+        <title>Guía de pesca de SOS-POOT</title> 
+        <meta name="origen" content="La información y parte de los diseños de la pagina pertenecen a Ushi No Tane, pero la representación de la información traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Diseños_PC/Style.css" type="text/css"/> <!-- Este CSS contiene los diseños de toda las paginas -->
         <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/>
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la funcion de insertar el nav y footer a la pagina-->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina y Este JS contiene la funcion de insertar el nav y footer a la pagina-->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la función de insertar el nav y footer a la pagina -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina y Este JS contiene la función de insertar el nav y footer a la pagina-->
     </head>
     
     <body>
@@ -16,11 +17,11 @@
         
         <div id="nav"></div>
 
-        <div id="content">
+        <div id="content" class="pag_pesc">
             <header style="display: flex; justify-content: space-between;">
                 <h1>Pescando</h1> 
                 <div style="display: flex; column-gap: 3em;">
-                    <a href="/Guia-de-SOS-POOT/Paginas/Actividades.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atras" class="icono" style="right:160px;"></img></a>
+                    <a href="/Guia-de-SOS-POOT/Paginas/Actividades.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atrás" class="icono" style="right:160px;"></img></a>
                     <a href="/Guia-de-SOS-POOT/index.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/home.png"  alt="home" class="icono" style="right:80px;"></img></a>
                 </div>
             </header>
@@ -28,7 +29,7 @@
             <main>
                 <p>Si eres como nosotros y te encanta completar los juegos al máximo, estarás sufriendo porque no encuentras los peces legendarios y no consigues completar tu museo en la villa Olivo.</p>
     
-                <p>Hemos pensado que sería una buena idea explicar en un artículo cómo se pesca y cómo podemos encontrar todos los peces legendarios de Story of Seasons Pioners of Olive Town para completar este apartado con facilidad.</p>
+                <p>Hemos pensado que sería una buena idea explicar en un artículo cómo se pesca y cómo podemos encontrar todos los peces legendarios de Story of Seasons Pioneers of Olive Town para completar este apartado con facilidad.</p>
     
                 <p>Así que si estas atascado/a con la pesca, no te preocupes que después de leer este artículo vas a poder conseguirlos todos los ejemplares que te faltan en tu museo.</p>
     
@@ -40,7 +41,7 @@
 
                 <p>A medida que vayas mejorando tus habilidades de pesca desbloquearás recetas para crear diferentes cebos. Estos aumentarán tus posibilidades de de conseguir tipos de pescados específicos tal y cómo te mostramos a continuación:</p>
 
-                <table class="data">
+                <table class="data cebos">
                     <tr>
                         <th style="text-align: center; width: 6em;">Nivel requerido</th>
                         <td style="text-align: center; width: 9.18em;">Nivel 1</td>
@@ -51,10 +52,10 @@
         
                     <tr>
                         <th>Cebos</th>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado pequeño.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de pescado pequeño</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de calamar.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de calamar</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado mediano.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de pescado mediano</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de gamba.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de gamba</b></p></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado pequeño.png" width="70px" height="70px"/><p><b>Cebo de pescado pequeño</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de calamar.png" width="70px" height="70px"/><p><b>Cebo de calamar</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado mediano.png" width="70px" height="70px"/><p><b>Cebo de pescado mediano</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de gamba.png" width="70px" height="70px"/><p><b>Cebo de gamba</b></p></div></td>
                     </tr>
 
                     <tr><td style="height: 0.5em; background-color:#34d389;" colspan="5"></td></td></tr>
@@ -69,14 +70,14 @@
         
                     <tr>
                         <th>Cebos</th>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de cangrejo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de cangrejo</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado grande.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de pescado grande</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de guardián.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo de guardián</b></p></td>
-                        <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo misterioso.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cebo misterioso</b></p></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de cangrejo.png" width="70px" height="70px"/><p><b>Cebo de cangrejo</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de pescado grande.png" width="70px" height="70px"/><p><b>Cebo de pescado grande</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo de guardián.png" width="70px" height="70px"/><p><b>Cebo de guardián</b></p></div></td>
+                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cebo/Cebo misterioso.png" width="70px" height="70px"/><p><b>Cebo misterioso</b></p></div></td>
                     </tr>
                 </table>
 
-                <i>Nota: No ahi recetas de cebo al llegar al nivel 4 y 9.</i>
+                <p><i>Nota: No ahi recetas de cebo al llegar al nivel 4 y 9.</i></p>
 
                 <p>Para usar un cebo para peces tienes que abrir tu inventario y elegir el que quieras usar. Después tendrás la opción de colocarlo. Luego verás un icono de un pez pequeño que significa que has colocado tu cebo correctamente y que se mostrará también cada vez que la lances. Intenta equipar y usar cebos siempre que puedas, ya que aumentarán tus probabilidades de éxito considerablemente.</p>
 
@@ -110,12 +111,12 @@
         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sardina</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Eperlano Shishamo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Jurel</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Arenque.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Arenque</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Bacalao</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p><b>Sardina</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p><b>Eperlano Shishamo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p><b>Jurel</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Arenque.png" width="70px" height="70px"/><p><b>Arenque</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p><b>Bacalao</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -142,12 +143,12 @@
         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Lubina</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p><b>Lubina</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -174,12 +175,12 @@
                         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pargo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sabalote</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Besugo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Platija.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Platija</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Salmón</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Dorado.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Dorado</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p><b>Pargo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p><b>Sabalote</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p><b>Besugo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Platija.png" width="70px" height="70px"/><p><b>Platija</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p><b>Salmón</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Dorado.png" width="70px" height="70px"/><p><b>Dorado</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -208,12 +209,12 @@
         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez remo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez remo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Atún.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Atún</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez caimán</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Rape</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro gigante</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez remo.png" width="70px" height="70px"/><p><b>Pez remo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Atún.png" width="70px" height="70px"/><p><b>Atún</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p><b>Pez caimán</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p><b>Rape</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro gigante.png" width="70px" height="70px"/><p><b>Siluro gigante</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -240,12 +241,12 @@
         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón gamuza barbudo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Camarón gamuza barbudo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón tigre gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Camarón tigre gigante</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta de roca</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo Gazami</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón gamuza barbudo.png" width="70px" height="70px"/><p><b>Camarón gamuza barbudo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón tigre gigante.png" width="70px" height="70px"/><p><b>Camarón tigre gigante</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p><b>Langosta</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p><b>Langosta de roca</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p><b>Cangrejo Gazami</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -272,12 +273,12 @@
         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo azul</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo peludo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo peludo</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de las nieves.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de las nieves</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar común</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar lanceolado</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar manopla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar manopla</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p><b>Cangrejo azul</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo peludo.png" width="70px" height="70px"/><p><b>Cangrejo peludo</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de las nieves.png" width="70px" height="70px"/><p><b>Cangrejo de las nieves</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p><b>Calamar común</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p><b>Calamar lanceolado</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar manopla.png" width="70px" height="70px"/><p><b>Calamar manopla</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -306,12 +307,12 @@
                         
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sepia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sepia</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Almeja roja.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Almeja roja</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Ostra.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Ostra</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mejillón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Mejillón</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Oreja de mar.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Oreja de mar</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Raya jaspeada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Raya jaspeada</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sepia.png" width="70px" height="70px"/><p><b>Sepia</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Almeja roja.png" width="70px" height="70px"/><p><b>Almeja roja</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Ostra.png" width="70px" height="70px"/><p><b>Ostra</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mejillón.png" width="70px" height="70px"/><p><b>Mejillón</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Oreja de mar.png" width="70px" height="70px"/><p><b>Oreja de mar</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Raya jaspeada.png" width="70px" height="70px"/><p><b>Raya jaspeada</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -338,12 +339,12 @@
 
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Fletán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Fletán</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mero Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Mero gigante</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez espada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez espada</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar gigante</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Rey Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo Rey Gigante</b></p></td>
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Fletán.png" width="70px" height="70px"/><p><b>Fletán</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mero Gigante.png" width="70px" height="70px"/><p><b>Mero gigante</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez espada.png" width="70px" height="70px"/><p><b>Pez espada</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar gigante.png" width="70px" height="70px"/><p><b>Calamar gigante</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Rey Gigante.png" width="70px" height="70px"/><p><b>Cangrejo Rey Gigante</b></p></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -366,8 +367,8 @@
 
                         <tr>
                             <th>Pez</th>
-                            <td style="text-align: center;" colspan="3"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td>
-                            <td style="text-align: center;" colspan="3"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez aurora</b></p></td>
+                            <td  colspan="3"><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td>
+                            <td  colspan="3"><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p><b>Pez aurora</b></p></div></td>
                         </tr>
         
                         <tr>
@@ -380,18 +381,18 @@
 
                 <h2>Jardines secretos</h2>
     
-                <p>Ahora que ya sabemos sobre los cebos y como conseguir la caña, vamos a ver cómo se consiguen todos los jardines secretos, cada uno de los jardines permanecera en una de las 4 estaciones y para desbloquearlos debe de hacerse de la siguiente forma:</p>
+                <p>Ahora que ya sabemos sobre los cebos y como conseguir la caña, vamos a ver cómo se consiguen todos los jardines secretos, cada uno de los jardines permanecerá en una de las 4 estaciones y para desbloquearlos debe de hacerse de la siguiente forma:</p>
 
                 <ul class="horario">
-                    <li class="gustos"><b>Primero:</b> Al trabajar en la granja apareceran mini dunendes por hay y a medida que recolectes mini duendes desbloquearas el jerdin de los dunde.</li>
-                    <li class="gustos"><b>Segundo:</b> En el jardin de los duende podras depositar los mini duendes que recolectaste a los lideres, cuanto mas seguidores deposite a un lider sera mejor las recompensa de los duende lideres.</li>
-                    <li class="gustos"><b>Tercero:</b> Cada mini duende equivale un punto y puedes usar esos puntos en el santuario que esta en el bosque detras del pueblo, en el santuario puede conseguir los jardines secretos.</li>
+                    <li class="gustos"><b>Primero:</b> Al trabajar en la granja aparecerán mini duendes por hay y a medida que recolectes mini duendes desbloquearas el jardín de los duendes.</li>
+                    <li class="gustos"><b>Segundo:</b> En el jardín de los duende podrás depositar los mini duendes que recolectaste a los lideres, cuanto mas seguidores deposite a un líder sera mejor las recompensa de los duende lideres.</li>
+                    <li class="gustos"><b>Tercero:</b> Cada mini duende equivale un punto y puedes usar esos puntos en el santuario que esta en el bosque detrás del pueblo, en el santuario puede conseguir los jardines secretos.</li>
                 </ul>
 
                 <h2>Lugares de pesca</h2>
 
                 <details>  <!-- Charco, Estanque, Lago antiguo y Playas -->
-                    <summary class="prin">1) Otras zonas</summary>
+                    <summary class="summary_general">1) Otras zonas</summary>
 
                     <table class="data">
                         <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
@@ -412,7 +413,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
                 
                             <tr> <!-- 24 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -432,7 +433,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td>
                                 <td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -453,7 +454,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
                         
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td>
                                 <td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -465,7 +466,7 @@
                             </tr>
                 
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td>
                                 <td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -477,7 +478,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td>
                                 <td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -489,7 +490,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td>
                                 <td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -501,7 +502,7 @@
                             </tr>
                 
                             <tr> <!-- 31 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo azul</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p><b>Cangrejo azul</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -512,7 +513,7 @@
                             </tr>
                 
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -523,7 +524,7 @@
                             </tr>
                 
                             <tr> <!-- 49 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -534,7 +535,7 @@
                             </tr>
                 
                             <tr> <!-- 50 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez aurora</b></p></td><td style="text-align: center;">Oricalco</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p><b>Pez aurora</b></p></div></td><td style="text-align: center;">Oricalco</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -554,7 +555,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
                         
                             <tr> <!-- 38 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Almeja roja.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Almeja roja</b></p></td><td style="text-align: center;">Ninguno</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Almeja roja.png" width="70px" height="70px"/><p><b>Almeja roja</b></p></div></td><td style="text-align: center;">Ninguno</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -565,7 +566,7 @@
                             </tr>
                 
                             <tr> <!-- 39 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Ostra.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Ostra</b></p></td><td style="text-align: center;">Ninguno</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Ostra.png" width="70px" height="70px"/><p><b>Ostra</b></p></div></td><td style="text-align: center;">Ninguno</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -576,7 +577,7 @@
                             </tr>
             
                             <tr> <!-- 40 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mejillón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Mejillón</b></p></td><td style="text-align: center;">Ninguno</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mejillón.png" width="70px" height="70px"/><p><b>Mejillón</b></p></div></td><td style="text-align: center;">Ninguno</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -587,7 +588,7 @@
                             </tr>
                             
                             <tr> <!-- 41 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Oreja de mar.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Oreja de mar</b></p></td><td style="text-align: center;">Ninguno</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Oreja de mar.png" width="70px" height="70px"/><p><b>Oreja de mar</b></p></div></td><td style="text-align: center;">Ninguno</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -601,7 +602,7 @@
                 </details>
 
                 <details> <!-- Tu granja -->
-                    <summary class="prin">2) Tu granja</summary>
+                    <summary class="summary_general">2) Tu granja</summary>
 
                     <table class="data">
                         <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
@@ -651,7 +652,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
         
                                 <tr> <!-- 04 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -662,7 +663,7 @@
                                 </tr>
                 
                                 <tr> <!-- 07 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ot" title="Otoño" style="margin: 0;"></p>
                                         <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -671,7 +672,7 @@
                                 </tr>
             
                                 <tr> <!-- 09 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -681,7 +682,7 @@
                                 </tr>
             
                                 <tr> <!-- 10 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td>
                                     <td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -693,7 +694,7 @@
                                 </tr>
             
                                 <tr> <!-- 11 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -704,7 +705,7 @@
                                 </tr>
             
                                 <tr> <!-- 12 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -715,7 +716,7 @@
                                 </tr>
             
                                 <tr> <!-- 26 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -726,7 +727,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -747,7 +748,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
         
                                 <tr> <!-- 01 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sardina</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p><b>Sardina</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -758,7 +759,7 @@
                                 </tr>
             
                                 <tr> <!-- 02 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Eperlano Shishamo</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p><b>Eperlano Shishamo</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -768,7 +769,7 @@
                                 </tr>
             
                                 <tr> <!-- 05 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Arenque.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Arenque</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Arenque.png" width="70px" height="70px"/><p><b>Arenque</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -780,7 +781,7 @@
                                 </tr>
             
                                 <tr> <!-- 08-->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Lubina</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p><b>Lubina</b></p></div></td>
                                     <td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -790,7 +791,7 @@
                                 </tr>
             
                                 <tr> <!-- 13 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pargo</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p><b>Pargo</b></p></div></td>
                                     <td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -800,7 +801,7 @@
                                 </tr>
             
                                 <tr> <!-- 17 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Salmón</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p><b>Salmón</b></p></div></td>
                                     <td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -812,7 +813,7 @@
                                 </tr>
             
                                 <tr> <!-- 25 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -823,7 +824,7 @@
                                 </tr>
             
                                 <tr> <!-- 30 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo Gazami</b></p></td><td style="text-align: center;">Basico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p><b>Cangrejo Gazami</b></p></div></td><td style="text-align: center;">Basico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -834,7 +835,7 @@
                                 </tr>
             
                                 <tr> <!-- 34 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar común</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p><b>Calamar común</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ve" title="Verano" style="margin: 0"></p>
                                         <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -844,7 +845,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -867,7 +868,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
         
                                 <tr> <!-- 01 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sardina</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p><b>Sardina</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -878,7 +879,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 03 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Jurel</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p><b>Jurel</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -890,7 +891,7 @@
                                 </tr>
             
                                 <tr> <!-- 06 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Bacalao</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p><b>Bacalao</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -900,7 +901,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 14 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sabalote</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p><b>Sabalote</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -912,7 +913,7 @@
                                 </tr>
     
                                 <tr> <!-- 15 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Besugo</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p><b>Besugo</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -922,7 +923,7 @@
                                 </tr>
             
                                 <tr> <!-- 17 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Salmón</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p><b>Salmón</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -933,7 +934,7 @@
                                 </tr>
             
                                 <tr> <!-- 19 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez remo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez remo</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez remo.png" width="70px" height="70px"/><p><b>Pez remo</b></p></div></td>
                                     <td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -943,7 +944,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 27 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón tigre gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Camarón tigre gigante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Camarón tigre gigante.png" width="70px" height="70px"/><p><b>Camarón tigre gigante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -954,19 +955,19 @@
                                 </tr>
                             
                                 <tr> <!-- 29 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta de roca</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p><b>Langosta de roca</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;"><p class="in" title="Invierno" style="margin: 0;"></p></div></td>
                                     <td style="text-align: center;">05:00 pm a 02:00 am</td>
                                 </tr>
             
                                 <tr> <!-- 31 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo azul</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo azul.png" width="70px" height="70px"/><p><b>Cangrejo azul</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;"><p class="in" title="Invierno" style="margin: 0;"></p></div></td>
                                     <td style="text-align: center;">06:00 am a 05:00 pm</td>
                                 </tr>
             
                                 <tr> <!-- 33 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de las nieves.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de las nieves</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de las nieves.png" width="70px" height="70px"/><p><b>Cangrejo de las nieves</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -977,7 +978,7 @@
                                 </tr>
             
                                 <tr> <!-- 35 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar lanceolado</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p><b>Calamar lanceolado</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -988,7 +989,7 @@
                                 </tr>
             
                                 <tr> <!-- 36 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar manopla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar manopla</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar manopla.png" width="70px" height="70px"/><p><b>Calamar manopla</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -997,7 +998,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1008,7 +1009,7 @@
                                 </tr>
             
                                 <tr> <!-- 49 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1029,7 +1030,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
         
                                 <tr> <!-- 04 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1040,7 +1041,7 @@
                                 </tr>
     
                                 <tr> <!-- 24 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1051,7 +1052,7 @@
                                 </tr>
     
                                 <tr> <!-- 26 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1062,7 +1063,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1083,7 +1084,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
     
                                 <tr> <!-- 04 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1094,7 +1095,7 @@
                                 </tr>
                 
                                 <tr> <!-- 07 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1105,7 +1106,7 @@
                                 </tr>
             
                                 <tr> <!-- 11 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1116,7 +1117,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 12 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1127,7 +1128,7 @@
                                 </tr>
                 
                                 <tr> <!-- 24 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1138,7 +1139,7 @@
                                 </tr>
                 
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1149,7 +1150,7 @@
                                 </tr>
                 
                                 <tr> <!-- 49 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1172,7 +1173,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                                 <tr> <!-- 01 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sardina</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p><b>Sardina</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1183,7 +1184,7 @@
                                 </tr>
             
                                 <tr> <!-- 03 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Jurel</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p><b>Jurel</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1194,7 +1195,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 08-->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Lubina</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p><b>Lubina</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ve" title="Verano" style="margin: 0"></p>
                                         <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -1203,7 +1204,7 @@
                                 </tr>
     
                                 <tr> <!-- 14 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sabalote</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sabalote.png" width="70px" height="70px"/><p><b>Sabalote</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1214,7 +1215,7 @@
                                 </tr>
     
                                 <tr> <!-- 15 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Besugo</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Besugo.png" width="70px" height="70px"/><p><b>Besugo</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -1224,7 +1225,7 @@
                                 </tr>
             
                                 <tr> <!-- 16 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Platija.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Platija</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Platija.png" width="70px" height="70px"/><p><b>Platija</b></p></div></td>
                                     <td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -1234,7 +1235,7 @@
                                 </tr>
             
                                 <tr> <!-- 18 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Dorado.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Dorado</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Dorado.png" width="70px" height="70px"/><p><b>Dorado</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1245,7 +1246,7 @@
                                 </tr>
             
                                 <tr> <!-- 20 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Atún.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Atún</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Atún.png" width="70px" height="70px"/><p><b>Atún</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1256,7 +1257,7 @@
                                 </tr>
                             
                                 <tr> <!-- 21 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez caimán</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p><b>Pez caimán</b></p></div></td>
                                     <td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
@@ -1267,7 +1268,7 @@
                                 </tr>
             
                                 <tr> <!-- 22 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Rape</b></p></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p><b>Rape</b></p></div></td>
                                     <td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1278,7 +1279,7 @@
                                 </tr>
             
                                 <tr> <!-- 28 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p><b>Langosta</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1289,13 +1290,13 @@
                                 </tr>
                             
                                 <tr> <!-- 29 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta de roca</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p><b>Langosta de roca</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;"><p class="in" title="Invierno" style="margin: 0;"></p></div></td>
                                     <td style="text-align: center;">10:00 am a 12:00 pm</td>
                                 </tr>
             
                                 <tr> <!-- 32 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo peludo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo peludo</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo peludo.png" width="70px" height="70px"/><p><b>Cangrejo peludo</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1306,7 +1307,7 @@
                                 </tr>
                             
                                 <tr> <!-- 37 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sepia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sepia</b></p></td><td style="text-align: center;">Hierro</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sepia.png" width="70px" height="70px"/><p><b>Sepia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1317,7 +1318,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1328,7 +1329,7 @@
                                 </tr>
             
                                 <tr> <!-- 49 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1339,7 +1340,7 @@
                                 </tr>
             
                                 <tr> <!-- 50 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez aurora</b></p></td><td style="text-align: center;">Oricalco</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p><b>Pez aurora</b></p></div></td><td style="text-align: center;">Oricalco</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1361,7 +1362,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                                 <tr> <!-- 09 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1371,7 +1372,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 07 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1382,7 +1383,7 @@
                                 </tr>
                 
                                 <tr> <!-- 24 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1393,7 +1394,7 @@
                                 </tr>
             
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1414,7 +1415,7 @@
                                 <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
                             
                                 <tr> <!-- 07 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1425,7 +1426,7 @@
                                 </tr>
                                 
                                 <tr> <!-- 21 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez caimán</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez caimán.png" width="70px" height="70px"/><p><b>Pez caimán</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1434,7 +1435,7 @@
                                 </tr>
                 
                                 <tr> <!-- 24 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo de río</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo de río.png" width="70px" height="70px"/><p><b>Cangrejo de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1445,7 +1446,7 @@
                                 </tr>
                 
                                 <tr> <!-- 30 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo Gazami</b></p></td><td style="text-align: center;">Basico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p><b>Cangrejo Gazami</b></p></div></td><td style="text-align: center;">Basico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1456,7 +1457,7 @@
                                 </tr>
                 
                                 <tr> <!-- 48 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1467,7 +1468,7 @@
                                 </tr>
                 
                                 <tr> <!-- 49 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1478,7 +1479,7 @@
                                 </tr>
                 
                                 <tr> <!-- 50 -->
-                                    <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez aurora</b></p></td><td style="text-align: center;">Oricalco</td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p><b>Pez aurora</b></p></div></td><td style="text-align: center;">Oricalco</td>
                                     <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                         <p class="pri" title="Primavera" style="margin: 0;"></p>
                                         <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1493,7 +1494,7 @@
                 </details>
 
                 <details>  <!-- Ciudad -->
-                    <summary class="prin">3) Ciudad</summary>
+                    <summary class="summary_general">3) Ciudad</summary>
 
                     <table class="data">
                         <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
@@ -1513,7 +1514,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 01 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Sardina</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Sardina.png" width="70px" height="70px"/><p><b>Sardina</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1524,7 +1525,7 @@
                             </tr>
             
                             <tr> <!-- 02 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Eperlano Shishamo</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Eperlano Shishamo.png" width="70px" height="70px"/><p><b>Eperlano Shishamo</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -1533,7 +1534,7 @@
                             </tr>
             
                             <tr> <!-- 08-->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Lubina</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p><b>Lubina</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ve" title="Verano" style="margin: 0"></p>
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -1542,7 +1543,7 @@
                             </tr>
             
                             <tr> <!-- 13 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pargo</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pargo.png" width="70px" height="70px"/><p><b>Pargo</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1551,7 +1552,7 @@
                             </tr>
             
                             <tr> <!-- 17 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Salmón</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Salmón.png" width="70px" height="70px"/><p><b>Salmón</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1562,7 +1563,7 @@
                             </tr>
             
                             <tr> <!-- 25 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1573,7 +1574,7 @@
                             </tr>
             
                             <tr> <!-- 30 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cangrejo Gazami</b></p></td><td style="text-align: center;">Basico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Gazami.png" width="70px" height="70px"/><p><b>Cangrejo Gazami</b></p></div></td><td style="text-align: center;">Basico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1584,7 +1585,7 @@
                             </tr>
             
                             <tr> <!-- 34 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar común</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar común.png" width="70px" height="70px"/><p><b>Calamar común</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ve" title="Verano" style="margin: 0"></p>
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
@@ -1594,7 +1595,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1615,7 +1616,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1626,7 +1627,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -1635,7 +1636,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1645,7 +1646,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1656,7 +1657,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1667,7 +1668,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1678,7 +1679,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1693,7 +1694,7 @@
                 </details>
 
                 <details>  <!-- Isla de los pescadores -->
-                    <summary class="prin">4) Isla de los pescadores</summary>
+                    <summary class="summary_general">4) Isla de los pescadores</summary>
 
                     <table class="data">
                         <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
@@ -1713,7 +1714,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 03 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Jurel</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Jurel.png" width="70px" height="70px"/><p><b>Jurel</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1724,7 +1725,7 @@
                             </tr>
             
                             <tr> <!-- 06 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Bacalao</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Bacalao.png" width="70px" height="70px"/><p><b>Bacalao</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1735,7 +1736,7 @@
                             </tr>
                             
                             <tr> <!-- 08-->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Lubina</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Lubina.png" width="70px" height="70px"/><p><b>Lubina</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1746,7 +1747,7 @@
                             </tr>
             
                             <tr> <!-- 22 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Rape</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Rape.png" width="70px" height="70px"/><p><b>Rape</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1757,7 +1758,7 @@
                             </tr>
             
                             <tr> <!-- 28 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta.png" width="70px" height="70px"/><p><b>Langosta</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1768,7 +1769,7 @@
                             </tr>
                         
                             <tr> <!-- 29 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langosta de roca</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langosta de roca.png" width="70px" height="70px"/><p><b>Langosta de roca</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1779,7 +1780,7 @@
                             </tr>
                             
                             <tr> <!-- 35 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Calamar lanceolado</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar lanceolado.png" width="70px" height="70px"/><p><b>Calamar lanceolado</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1790,7 +1791,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1801,7 +1802,7 @@
                             </tr>
             
                             <tr> <!-- 49 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez brillante</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez brillante.png" width="70px" height="70px"/><p><b>Pez brillante</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1812,7 +1813,7 @@
                             </tr>
             
                             <tr> <!-- 50 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez aurora</b></p></td><td style="text-align: center;">Oricalco</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez aurora.png" width="70px" height="70px"/><p><b>Pez aurora</b></p></div></td><td style="text-align: center;">Oricalco</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1834,7 +1835,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1845,7 +1846,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -1854,7 +1855,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1864,7 +1865,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1875,7 +1876,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1886,7 +1887,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1897,7 +1898,7 @@
                             </tr>
     
                             <tr> <!-- 26 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Langostino de río</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Langostino de río.png" width="70px" height="70px"/><p><b>Langostino de río</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1908,7 +1909,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1923,7 +1924,7 @@
                 </details>
 
                 <details>  <!-- Jardines -->
-                    <summary class="prin">5) Jardines</summary>
+                    <summary class="summary_general">5) Jardines</summary>
 
                     <table class="data">
                         <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
@@ -1945,7 +1946,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1956,7 +1957,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -1965,7 +1966,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1975,7 +1976,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1986,7 +1987,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -1997,7 +1998,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2008,7 +2009,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2029,7 +2030,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2040,7 +2041,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -2049,7 +2050,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2059,7 +2060,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2070,7 +2071,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2081,7 +2082,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2092,7 +2093,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2113,7 +2114,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
                             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2124,7 +2125,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -2133,7 +2134,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2143,7 +2144,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2154,7 +2155,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2165,7 +2166,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2176,7 +2177,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2197,7 +2198,7 @@
                             <tr><th>Pez</th><th>Nivel de caña de pescar</th><th style="width: 5em;">Estación</th><th style="width: 180px;">Tiempo</th></tr>
             
                             <tr> <!-- 04 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Leucisco</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Leucisco.png" width="70px" height="70px"/><p><b>Leucisco</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2208,7 +2209,7 @@
                             </tr>
                 
                             <tr> <!-- 07 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Anguila</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Anguila.png" width="70px" height="70px"/><p><b>Anguila</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="ot" title="Otoño" style="margin: 0;"></p>
                                     <p class="in" title="Invierno" style="margin: 0;"></p>
@@ -2217,7 +2218,7 @@
                             </tr>
             
                             <tr> <!-- 09 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Perca amarilla</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Perca amarilla.png" width="70px" height="70px"/><p><b>Perca amarilla</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2227,7 +2228,7 @@
                             </tr>
             
                             <tr> <!-- 10 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Tilapia</b></p></td><td style="text-align: center;">Hierro</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Tilapia.png" width="70px" height="70px"/><p><b>Tilapia</b></p></div></td><td style="text-align: center;">Hierro</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2238,7 +2239,7 @@
                             </tr>
             
                             <tr> <!-- 11 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Siluro</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro.png" width="70px" height="70px"/><p><b>Siluro</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2249,7 +2250,7 @@
                             </tr>
                             
                             <tr> <!-- 12 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Cabeza de serpiente</b></p></td><td style="text-align: center;">Plata</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cabeza de serpiente.png" width="70px" height="70px"/><p><b>Cabeza de serpiente</b></p></div></td><td style="text-align: center;">Plata</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2260,7 +2261,7 @@
                             </tr>
             
                             <tr> <!-- 48 -->
-                                <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b style="font-size: 13.5px;">Pez radiante</b></p></td><td style="text-align: center;">Básico</td>
+                                <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez radiante.png" width="70px" height="70px"/><p><b>Pez radiante</b></p></div></td><td style="text-align: center;">Básico</td>
                                 <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 14px; column-gap: 6px;">
                                     <p class="pri" title="Primavera" style="margin: 0;"></p>
                                     <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2275,16 +2276,15 @@
 
                 <h2>Peces guardianes</h2>
 
-                <p>El pez guardián se puede pescar comenzando con la caña de pescar dorada, aunque se recomienda la caña de pescar de oricalco. Están disponibles en cualquier temporada.</p>
+                <p><i>Nota: Los peces guardianes se pueden pescar una caña de nivel dorada o superior, aunque se recomienda usar la caña de pescar de oricalco.</i></p>
 
                 <details> <!-- Guardianes -->
-                    <summary class="prin" style="margin-bottom: 30px;">Guardianes</summary>
+                    <summary class="summary_general summary_general_fin" style="margin-bottom: 30px;">Guardianes</summary>
 
-                    <table class="data" style="margin-bottom: 20px;">
-                        <tr><th style="width: 9.5em;">Pez</th><th style="width: 7em;">Nivel de caña de pescar</th><th>Ubicacion</th><th style="width: 7em;">Tiempo</th><th style="width: 6em;">Clima</th></tr>
+                    <table class="data pesc_guard" style="margin-bottom: 20px;">
+                        <tr><th style="width: 9.5em;">Pez</th><th>Ubicación</th><th style="width: 7em;">Tiempo</th><th style="width: 6em;">Clima</th></tr>
                         <tr> <!-- 23 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Siluro gigante</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Siluro gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Siluro gigante</b></p></div></td>
                             <td>
                                 <ul class="horario">
                                     <li class="gustos">Área 1 Río.</li>
@@ -2301,8 +2301,8 @@
                         </tr>
 
                         <tr> <!-- 42 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Raya jaspeada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Raya jaspeada</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Área 3 Océano</td><td style="text-align: center;">14:00 - 16:00</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Raya jaspeada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Raya jaspeada</b></p></div></td>
+                            <td>Área 3 Océano</td><td style="text-align: center;">14:00 - 16:00</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; gap: 6px;">
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
@@ -2311,8 +2311,8 @@
                         </tr>
 
                         <tr> <!-- 43 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Fletán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Fletán</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Lago antiguo</td><td style="text-align: center;">21:00 - 23:00</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Fletán.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Fletán</b></p></div></td>
+                            <td>Lago antiguo</td><td style="text-align: center;">21:00 - 23:00</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; gap: 6px;">
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Lluvioso.png" width="40px" height="40px" title="Lluvioso"/></div>
@@ -2322,8 +2322,8 @@
                         </tr>
 
                         <tr> <!-- 44 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mero Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Mero gigante</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Área 1 Océano</td><td style="text-align: center;">09:00 - 11:00</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Mero Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Mero gigante</b></p></div></td>
+                            <td>Área 1 Océano</td><td style="text-align: center;">09:00 - 11:00</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; gap: 6px;">
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Lluvioso.png" width="40px" height="40px" title="Lluvioso"/></div>
@@ -2331,8 +2331,8 @@
                         </tr>
 
                         <tr> <!-- 45 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez espada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Pez espada</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Área 2 Océano</td><td style="text-align: center;">12:00 - 14:00</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Pez espada.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Pez espada</b></p></div></td>
+                            <td>Área 2 Océano</td><td style="text-align: center;">12:00 - 14:00</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; gap: 6px;">
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                 <div><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
@@ -2340,8 +2340,8 @@
                         </tr>
     
                         <tr> <!-- 46 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Calamar gigante</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Isla de los pescadores Océano</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Calamar gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Calamar gigante</b></p></div></td>
+                            <td>Isla de los pescadores Océano</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 26px; column-gap: 8px;">
                                 <p class="pri" title="Primavera" style="margin: 0;"></p>
                                 <p class="ve" title="Verano" style="margin: 0"></p>
@@ -2357,8 +2357,8 @@
                         </tr>
                         
                         <tr> <!-- 47 -->
-                            <td style="text-align: center;"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Rey Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Cangrejo Rey Gigante</b></p></td>
-                            <td style="text-align: center;">Oro o superios</td><td>Área 3 Lago Mina</td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Peces/Cangrejo Rey Gigante.png" width="70px" height="70px"/><p style="text-align:center; margin: 0 10px 8px 10px;"><b>Cangrejo Rey Gigante</b></p></div></td>
+                            <td>Área 3 Lago Mina</td>
                             <td><div style=" display: flex; flex-wrap: wrap; justify-content: space-evenly; row-gap: 26px; column-gap: 8px;">
                                 <p class="pri" title="Primavera" style="margin: 0;"></p>
                                 <p class="ve" title="Verano" style="margin: 0"></p>

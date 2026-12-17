@@ -1,25 +1,27 @@
 <!DOCTYPE html>
 <html lang="es"> 
     <head>
-        <meta charset="UTF-8">   <!-- Para usar la escritura latina -->
-        <title>Guia de Cultivoss de SOS-FOMT</title> 
-        <meta name="origen" content="La informacion y parte de los diseños de la pagina pertenesen a Ushi No Tane, pero la representacion de la informacion traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
-        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Style.css" type="text/css" />
+        <meta charset="UTF-8"> <!-- Para usar la escritura latina -->
+        <title>Guía de Cultivos de SOS-POOT</title> 
+        <meta name="origen" content="La información y parte de los diseños de la pagina pertenecen a Ushi No Tane, pero la representación de la información traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Diseños_PC/Style.css" type="text/css"/> <!-- Este CSS contiene los diseños de toda las paginas -->
         <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/>
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la funcion de insertar el nav y footer a la pagina-->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la función de insertar el nav y footer a la pagina -->
     </head>
     
     <body>
         <!-- Pantalla de carga -->
         <div id="loading"></div>
-        
+
         <div id="nav"></div>
 
-        <div id="content">
+        <div id="content" class="pag_cult">
             <header style="display: flex; justify-content: space-between;">
                 <h1>Cultivos</h1>
+
                 <div style="display: flex; column-gap: 3em;">
-                    <a href="/Guia-de-SOS-POOT/Paginas/Actividades.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atras" class="icono" style="right:160px;"></img></a>
+                    <a href="/Guia-de-SOS-POOT/Paginas/Actividades.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atrás" class="icono" style="right:160px;"></img></a>
                     <a href="/Guia-de-SOS-POOT/index.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/home.png"  alt="home" class="icono" style="right:80px;"></img></a>
                 </div>
             </header>
@@ -27,23 +29,23 @@
             <main>
                 <p>En este juego existen diferentes cultivos, como el cultivo de setas, frutas y verduras, cultivos especiales, flores y productos de árboles. Cada cultivo requiere ser plantado en una estación específica y, además, si los cultivos que cosechas los pasas por el semillero, obtendrás de vuelta su semilla, pero esta aumentará su grado. Al ser plantado, su producto también tendrá un grado mayor. Si sigues ese proceso, terminarás cosechando productos de nivel 10, que es el nivel más alto que pueden tener tus productos cosechados. Existen 4 grados que se pueden representar como cobre (Nvl0), hierro (Nvl1 - Nvl4), platino (Nvl5 - Nvl7) y oro (Nvl8 - Nvl10).</p>
 
-                <p><b>Nota:</b> Los cultivo de grado de oro de nivel 10 son los más caros en el mercado por lo que puedes ganar mucho dinero vendiendolo y tambien los platillos que prepares con ellos tendran un efecto mucho mayor.</p>
-    
+                <p><b>Nota:</b> Los cultivo de grado de oro de nivel 10 son los más caros en el mercado por lo que puedes ganar mucho dinero vendiéndolo y también los platillos que prepares con ellos tendrán un efecto mucho mayor.</p>
+
                 <h2>Lista de cultivos</h2>
 
                 <p>A continuación se puede observar la lista de cultivos que puedes cultivar y cosechar.</p>
 
                 <details> <!-- Lista de Frutas y Verduras -->
-                    <summary class="prin">Lista de cultivos de Frutas y Verduras</summary>
+                    <summary class="summary_general">Lista de cultivos de Frutas y Verduras</summary>
 
                     <div style="display: flex; justify-content: center; margin: 15px auto;">
                         <div>
                             <table class="data" style="margin:0;" id="cc1"> <!-- 01 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
             
                                 <div> <!-- patatas -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Patata.png" width="60px" height="60px"/><p><b>Patata</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Patata.png" width="60px" height="60px"/><p><b>Patata</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -70,7 +72,7 @@
                                     </tr>
                                     
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Patata estrella.png" width="60px" height="60px"/><p><b>Patata</b><b>estrella</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Patata estrella.png" width="60px" height="60px"/><p><b>Patata</b><br><b>estrella</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -97,9 +99,9 @@
                                     </tr>
                                 </div>
             
-                                <div> <!-- navos -->
+                                <div> <!-- nabos -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo.png" width="60px" height="60px"/><p><b>Nabo</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo.png" width="60px" height="60px"/><p><b>Nabo</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -124,7 +126,7 @@
                                     </tr>
                                     
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo gigante.png" width="60px" height="60px"/><p><b>Nabo</b><b>gigante</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo gigante.png" width="60px" height="60px"/><p><b>Nabo<br>gigante</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -150,7 +152,7 @@
                                 </div>
                                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pepino.png" width="60px" height="60px"/><p><b>Pepino</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pepino.png" width="60px" height="60px"/><p><b>Pepino</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -176,10 +178,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc2"> <!-- 02 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Cebolla.png" width="60px" height="60px"/><p><b>Cebolla</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Cebolla.png" width="60px" height="60px"/><p><b>Cebolla</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -206,7 +208,7 @@
             
                                 <div> <!-- Fresas -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Fresa.png" width="60px" height="60px"/><p><b>Fresa</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Fresa.png" width="60px" height="60px"/><p><b>Fresa</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -231,7 +233,7 @@
                                     </tr>
                                     
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Fresa dorada.png" width="60px" height="60px"/><p><b>Fresa</b><b>dorada</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Fresa dorada.png" width="60px" height="60px"/><p><b>Fresa<br>dorada</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -257,7 +259,7 @@
                                 </div>
                                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Ajo.png" width="60px" height="60px"/><p><b>Ajo</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Ajo.png" width="60px" height="60px"/><p><b>Ajo</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -282,7 +284,7 @@
                                 </tr>
                                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Calabacín.png" width="60px" height="60px"/><p><b>Calabacín</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Calabacín.png" width="60px" height="60px"/><p><b>Calabacín</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -308,10 +310,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc3"> <!-- 03 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Calabaza.png" width="60px" height="60px"/><p><b>Calabaza</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Calabaza.png" width="60px" height="60px"/><p><b>Calabaza</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -337,7 +339,7 @@
             
                                 <div> <!-- Maíces -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Maíz.png" width="60px" height="60px"/><p><b>Maíz</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Maíz.png" width="60px" height="60px"/><p><b>Maíz</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -362,7 +364,7 @@
                                     </tr>
                                     
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Maíz mosaico.png" width="60px" height="60px"/><p><b>Maíz</b><b>mosaico</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Maíz mosaico.png" width="60px" height="60px"/><p><b>Maíz<br>mosaico</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -389,7 +391,7 @@
     
                                 <div> <!-- Tomates -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Tomate.png" width="60px" height="60px"/><p><b>Tomate</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Tomate.png" width="60px" height="60px"/><p><b>Tomate</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -415,7 +417,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Tomate gigante.png" width="60px" height="60px"/><p><b>Tomate</b><b>gigante</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Tomate gigante.png" width="60px" height="60px"/><p><b>Tomate<br>gigante</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -443,10 +445,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc4"> <!-- 04 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pimiento rojo.png" width="60px" height="60px"/><p><b>Pimiento</b><b>rojo</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pimiento rojo.png" width="60px" height="60px"/><p><b>Pimiento<br>rojo</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -472,7 +474,7 @@
             
                                 <div> <!-- Berenjenas -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Berenjena.png" width="60px" height="60px"/><p><b>Berenjena</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Berenjena.png" width="60px" height="60px"/><p><b>Berenjena</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -498,7 +500,7 @@
                                     </tr>
                                     
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Berenjena redonda.png" width="60px" height="60px"/><p><b>Berenjena</b><b>redonda</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Berenjena redonda.png" width="60px" height="60px"/><p><b>Berenjena<br>redonda</b></p></div></td>
     
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -524,9 +526,10 @@
                                     </tr>
                                 </div>
     
-                                <div> <!-- Melónes -->
+                                <div> <!-- Melones -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melon.png" width="60px" height="60px"/><p><b>Melón</b></p></div></div></td>
+                                        
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melon.png" width="60px" height="60px"/><p><b>Melón</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -552,7 +555,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melón joya.png" width="60px" height="60px"/><p><b>Melón</b><b>joya</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melón joya.png" width="60px" height="60px"/><p><b>Melón<br>joya</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -580,10 +583,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc5"> <!-- 05 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pimiento verde.png" width="60px" height="60px"/><p><b>Pimiento</b><b>verde</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Pimiento verde.png" width="60px" height="60px"/><p><b>Pimiento<br>verde</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -609,7 +612,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Piña.png" width="60px" height="60px"/><p><b>Piña</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Piña.png" width="60px" height="60px"/><p><b>Piña</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -635,7 +638,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Sandía.png" width="60px" height="60px"/><p><b>Sandía</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Sandía.png" width="60px" height="60px"/><p><b>Sandía</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -661,7 +664,7 @@
     
                                 <div> <!-- Espinacas -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Espinaca.png" width="60px" height="60px"/><p><b>Espinaca</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Espinaca.png" width="60px" height="60px"/><p><b>Espinaca</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -686,7 +689,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Espinaca corazón.png" width="60px" height="60px"/><p><b>Espinaca</b><b>corazón</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Espinaca corazón.png" width="60px" height="60px"/><p><b>Espinaca<br>corazón</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -713,10 +716,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc6"> <!-- 06 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Zanahoria.png" width="60px" height="60px"/><p><b>Zanahoria</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Zanahoria.png" width="60px" height="60px"/><p><b>Zanahoria</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -742,7 +745,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Quingombó.png" width="60px" height="60px"/><p><b>Quingombó</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Quingombó.png" width="60px" height="60px"/><p><b>Quingombó</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -767,7 +770,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Bok choy.png" width="60px" height="60px"/><p><b>Bok</b><b>choy</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Bok choy.png" width="60px" height="60px"/><p><b>Bok<br>choy</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -794,7 +797,7 @@
     
                                 <div> <!-- Boniatos -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Boniato.png" width="60px" height="60px"/><p><b>Boniato</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Boniato.png" width="60px" height="60px"/><p><b>Boniato</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -819,7 +822,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Boniato gigante.png" width="60px" height="60px"/><p><b>Boniato</b><b>gigante</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Boniato gigante.png" width="60px" height="60px"/><p><b>Boniato<br>gigante</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -846,10 +849,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc7"> <!-- 07 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Chile.png" width="60px" height="60px"/><p><b>Chile</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Chile.png" width="60px" height="60px"/><p><b>Chile</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -875,7 +878,7 @@
     
                                 <div> <!-- Nabos daikon -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo daikon.png" width="60px" height="60px"/><p><b>Nabo</b><b>daikon</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo daikon.png" width="60px" height="60px"/><p><b>Nabo<br>daikon</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -901,7 +904,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo daikon con patas.png" width="60px" height="60px"/><p><b>Nabo daikon</b><b>con patas</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Nabo daikon con patas.png" width="60px" height="60px"/><p><b>Nabo daikon<br>con patas</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -928,7 +931,7 @@
                                 </div>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Bardana.png" width="60px" height="60px"/><p><b>Bardana</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Bardana.png" width="60px" height="60px"/><p><b>Bardana</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -953,7 +956,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Brócoli.png" width="60px" height="60px"/><p><b>Brócoli</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Brócoli.png" width="60px" height="60px"/><p><b>Brocoli</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -980,10 +983,10 @@
                             </table>
     
                             <table class="data" style="margin: 0; display:none" id="cc8"> <!-- 08 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col.png" width="60px" height="60px"/><p><b>Col</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col.png" width="60px" height="60px"/><p><b>Col</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1010,7 +1013,7 @@
     
                                 <div> <!-- Coles china -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col china.png" width="60px" height="60px"/><p><b>Col</b><b>china</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col china.png" width="60px" height="60px"/><p><b>Col<br>china</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1035,7 +1038,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col china dorada.png" width="60px" height="60px"/><p><b>Col china</b><b>dorada</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Col china dorada.png" width="60px" height="60px"/><p><b>Col china<br>dorada</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1062,7 +1065,7 @@
     
                                 <div> <!-- Puerros -->
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Puerro.png" width="60px" height="60px"/><p><b>Puerro</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Puerro.png" width="60px" height="60px"/><p><b>Puerro</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1087,7 +1090,7 @@
                                     </tr>
                                         
                                     <tr>
-                                        <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Puerro gigante.png" width="60px" height="60px"/><p><b>Puerro</b><b>gigante</b></p></div></div></td>
+                                        <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Puerro gigante.png" width="60px" height="60px"/><p><b>Puerro<br>gigante</b></p></div></td>
         
                                         <td style="font-weight: bold;">
                                             <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1113,7 +1116,7 @@
                                 </div>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Rabano.png" width="60px" height="60px"/><p><b>Rabano</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Rabano.png" width="60px" height="60px"/><p><b>Rábano</b></p></div></td>
     
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1149,13 +1152,13 @@
                 </details>
 
                 <details> <!-- Lista de otros cultivos -->
-                    <summary class="prin">Lista de Otros cultivos</summary>
-                    <table class="data">
+                    <summary class="summary_general">Lista de Otros cultivos</summary>
 
-                        <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas o planta</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                    <table class="data" id="coc1">
+                        <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semillas o planta</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
 
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Forraje.png" width="60px" height="60px"/><p><b>Forraje</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Forraje.png" width="60px" height="60px"/><p><b>Forraje</b></p></div></td>
 
                             <td style="font-weight: bold;">
                                     <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1179,7 +1182,7 @@
                         </tr>
                         
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Forraje deluxe.png" width="60px" height="60px"/><p><b>Forraje</b><b>deluxe</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Forraje deluxe.png" width="60px" height="60px"/><p><b>Forraje<br>deluxe</b></p></div></td>
 
                             <td style="font-weight: bold;">
                                     <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1197,10 +1200,10 @@
                         </tr>
 
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Hojas de té.png" width="60px" height="60px"/><p><b>Hojas</b><b>de té</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Hojas de té.png" width="60px" height="60px"/><p><b>Hojas<br>de té</b></p></div></td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 64 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 80 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 96 <b class="dinero">G</b></p>
@@ -1208,7 +1211,7 @@
                             </td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 77 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 96 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 116 <b class="dinero">G</b></p>
@@ -1225,10 +1228,10 @@
                         </tr>
 
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Trigo.png" width="60px" height="60px"/><p><b>Trigo</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Trigo.png" width="60px" height="60px"/><p><b>Trigo</b></p></div></td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 88 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 110 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 132 <b class="dinero">G</b></p>
@@ -1236,7 +1239,7 @@
                             </td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 106 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 133 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 159 <b class="dinero">G</b></p>
@@ -1253,10 +1256,10 @@
                         </tr>
 
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Judías.png" width="60px" height="60px"/><p><b>Judías</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Judías.png" width="60px" height="60px"/><p><b>Judías</b></p></div></td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 80 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 100 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 120 <b class="dinero">G</b></p>
@@ -1264,7 +1267,7 @@
                             </td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 96 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 120 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 144 <b class="dinero">G</b></p>
@@ -1281,10 +1284,10 @@
                         </tr>
 
                         <tr>
-                            <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Arroz.png" width="60px" height="60px"/><p><b>Arroz</b></p></div></div></td>
+                            <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Arroz.png" width="60px" height="60px"/><p><b>Arroz</b></p></div></td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 83 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 104 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 125 <b class="dinero">G</b></p>
@@ -1292,7 +1295,7 @@
                             </td>
 
                             <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                     <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 100 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 125 <b class="dinero">G</b></p>
                                     <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 150 <b class="dinero">G</b></p>
@@ -1311,16 +1314,15 @@
                 </details>
 
                 <details> <!-- Lista de cultivos de flores -->
-                    <summary class="prin">Lista de cultivos de flores</summary>
+                    <summary class="summary_general">Lista de cultivos de flores</summary>
 
                     <div style="display: flex; justify-content: center; margin: 15px auto;">
                         <div>
                             <table class="data" style="margin:0;" id="cf1"> <!-- 01 -->
-
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Tulipán.png" width="60px" height="60px"/><p><b>Tulipán</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Tulipán.png" width="60px" height="60px"/><p><b>Tulipán</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1346,7 +1348,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Nemophila.png" width="60px" height="60px"/><p><b>Nemophila</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Nemophila.png" width="60px" height="60px"/><p><b>Nemophila</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1372,7 +1374,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Pensamiento.png" width="60px" height="60px"/><p><b>Pensamiento</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Pensamiento.png" width="60px" height="60px"/><p><b>Pensamiento</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1398,7 +1400,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Ranúnculo.png" width="60px" height="60px"/><p><b>Ranúnculo</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Ranúnculo.png" width="60px" height="60px"/><p><b>Ranúnculo</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1424,7 +1426,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Pensamiento negro.png" width="60px" height="60px"/><p><b>Pensamiento</b><b>negro</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Pensamiento negro.png" width="60px" height="60px"/><p><b>Pensamiento<br>negro</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1451,13 +1453,13 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="cf2"> <!-- 02 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Hibisco.png" width="60px" height="60px"/><p><b>Hibisco</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Hibisco.png" width="60px" height="60px"/><p><b>Hibisco</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 91 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 114 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 137 <b class="dinero">G</b></p>
@@ -1465,7 +1467,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 109 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 136 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 164 <b class="dinero">G</b></p>
@@ -1479,10 +1481,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Petunia.png" width="60px" height="60px"/><p><b>Petunia</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Petunia.png" width="60px" height="60px"/><p><b>Petunia</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 108 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 135 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 162 <b class="dinero">G</b></p>
@@ -1490,7 +1492,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 130 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 163 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 195 <b class="dinero">G</b></p>
@@ -1504,10 +1506,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Caléndula.png" width="60px" height="60px"/><p><b>Caléndula</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Caléndula.png" width="60px" height="60px"/><p><b>Calendula</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 135 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 169 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 203 <b class="dinero">G</b></p>
@@ -1515,7 +1517,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 162 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 203 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 243 <b class="dinero">G</b></p>
@@ -1529,10 +1531,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Girasol.png" width="60px" height="60px"/><p><b>Girasol</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Girasol.png" width="60px" height="60px"/><p><b>Girasol</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 192 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 240 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 288 <b class="dinero">G</b></p>
@@ -1540,7 +1542,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 230 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 288 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 345 <b class="dinero">G</b></p>
@@ -1554,10 +1556,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Lirio.png" width="60px" height="60px"/><p><b>Lirio</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Lirio.png" width="60px" height="60px"/><p><b>Lirio</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 256 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 320 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 384 <b class="dinero">G</b></p>
@@ -1565,7 +1567,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 307 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 384 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 461 <b class="dinero">G</b></p>
@@ -1580,13 +1582,13 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="cf3"> <!-- 03 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Rosa.png" width="60px" height="60px"/><p><b>Rosa</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Rosa.png" width="60px" height="60px"/><p><b>Rosa</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 104 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 130 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 156 <b class="dinero">G</b></p>
@@ -1594,7 +1596,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 125 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 156 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 188 <b class="dinero">G</b></p>
@@ -1608,10 +1610,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Crisantemo.png" width="60px" height="60px"/><p><b>Crisantemo</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Crisantemo.png" width="60px" height="60px"/><p><b>Crisantemo</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 121 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 151 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 182 <b class="dinero">G</b></p>
@@ -1619,7 +1621,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 145 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 181 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 218 <b class="dinero">G</b></p>
@@ -1633,10 +1635,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Clemátide.png" width="60px" height="60px"/><p><b>Clemátide</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Clemátide.png" width="60px" height="60px"/><p><b>Clemátide</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 150 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 188 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 225 <b class="dinero">G</b></p>
@@ -1644,7 +1646,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 180 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 225 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 270 <b class="dinero">G</b></p>
@@ -1658,10 +1660,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Margarita.png" width="60px" height="60px"/><p><b>Margarita</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Margarita.png" width="60px" height="60px"/><p><b>Margarita</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 240 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 300 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 360 <b class="dinero">G</b></p>
@@ -1669,7 +1671,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 288 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 360 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 432 <b class="dinero">G</b></p>
@@ -1683,10 +1685,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Rosa negra.png" width="60px" height="60px"/><p><b>Rosa</b><b>negra</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Rosa negra.png" width="60px" height="60px"/><p><b>Rosa<br>negra</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 400 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 500 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 600 <b class="dinero">G</b></p>
@@ -1694,7 +1696,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 480 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 600 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 720 <b class="dinero">G</b></p>
@@ -1709,13 +1711,13 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="cf4"> <!-- 04 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de semilla</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Cineraria.png" width="60px" height="60px"/><p><b>Cineraria</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Cineraria.png" width="60px" height="60px"/><p><b>Cineraria</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 104 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 130 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 156 <b class="dinero">G</b></p>
@@ -1723,7 +1725,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 125 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 156 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 188 <b class="dinero">G</b></p>
@@ -1737,10 +1739,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Prímula.png" width="60px" height="60px"/><p><b>Prímula</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Prímula.png" width="60px" height="60px"/><p><b>Prímula</b></p></div></td>
 
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 121 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 151 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 182 <b class="dinero">G</b></p>
@@ -1748,7 +1750,7 @@
                                     </td>
 
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 145 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 181 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 218 <b class="dinero">G</b></p>
@@ -1762,10 +1764,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Begonia.png" width="60px" height="60px"/><p><b>Begonia</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Begonia.png" width="60px" height="60px"/><p><b>Begonia</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 150 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 188 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 225 <b class="dinero">G</b></p>
@@ -1773,7 +1775,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 180 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 225 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 270 <b class="dinero">G</b></p>
@@ -1787,10 +1789,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Campánula.png" width="60px" height="60px"/><p><b>Campánula</b></p></div></div></td>
-                                    
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Campánula.png" width="60px" height="60px"/><p><b>Campanula</b></p></div></td>
+
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 192 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 240 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 288 <b class="dinero">G</b></p>
@@ -1798,7 +1800,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 230 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 288 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 345 <b class="dinero">G</b></p>
@@ -1812,10 +1814,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Eléboro.png" width="60px" height="60px"/><p><b>Eléboro</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Flores/Eléboro.png" width="60px" height="60px"/><p><b>Eléboro</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 480 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 600 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 720 <b class="dinero">G</b></p>
@@ -1823,7 +1825,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 576 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 720 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 864 <b class="dinero">G</b></p>
@@ -1845,16 +1847,16 @@
                 </details>
 
                 <details> <!-- Lista de cultivos de arboles -->
-                    <summary class="prin">Lista de cultivos de arboles</summary>
+                    <summary class="summary_general">Lista de cultivos de arboles</summary>
 
                     <div style="display: flex; justify-content: center; margin: 15px auto;">
                         <div>
                             <table class="data" style="margin:0;" id="ca1"> <!-- 01 -->
 
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plantula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plántula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Grano de café.png" width="60px" height="60px"/><p><b>Grano de</b><b>café</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Grano de café.png" width="60px" height="60px"/><p><b>Grano de<br>café</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1880,7 +1882,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Cereza.png" width="60px" height="60px"/><p><b>Cereza</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Cereza.png" width="60px" height="60px"/><p><b>Cereza</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1906,7 +1908,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Naranja.png" width="60px" height="60px"/><p><b>Naranja</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Naranja.png" width="60px" height="60px"/><p><b>Naranja</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1932,7 +1934,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aguacate.png" width="60px" height="60px"/><p><b>Aguacate</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aguacate.png" width="60px" height="60px"/><p><b>Aguacate</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1958,7 +1960,7 @@
                                 </tr>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aguacate gigante.png" width="60px" height="60px"/><p><b>Aguacate</b><b>gigante</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aguacate gigante.png" width="60px" height="60px"/><p><b>Aguacate<br>gigante</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -1985,10 +1987,10 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="ca2"> <!-- 02 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plantula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plántula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Almendra.png" width="60px" height="60px"/><p><b>Almendra</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Almendra.png" width="60px" height="60px"/><p><b>Almendra</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2013,7 +2015,7 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Limon.png" width="60px" height="60px"/><p><b>Limón</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Limon.png" width="60px" height="60px"/><p><b>Limón</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2038,7 +2040,7 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Coco.png" width="60px" height="60px"/><p><b>Coco</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Coco.png" width="60px" height="60px"/><p><b>Coco</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2063,7 +2065,7 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Banana.png" width="60px" height="60px"/><p><b>Banana</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Banana.png" width="60px" height="60px"/><p><b>Banana</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2089,13 +2091,13 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="ca3"> <!-- 03 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plantula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plántula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Cacao.png" width="60px" height="60px"/><p><b>Cacao</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Grano de cacao.png" width="60px" height="60px"/><p><b>Cacao</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 120 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 150 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 180 <b class="dinero">G</b></p>
@@ -2103,7 +2105,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 144 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 180 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 216 <b class="dinero">G</b></p>
@@ -2117,10 +2119,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Mango.png" width="60px" height="60px"/><p><b>Mango</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Mango.png" width="60px" height="60px"/><p><b>Mango</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 224 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 280 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 336 <b class="dinero">G</b></p>
@@ -2128,7 +2130,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 269 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 336 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 404 <b class="dinero">G</b></p>
@@ -2142,10 +2144,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melocotón.png" width="60px" height="60px"/><p><b>Melocotón</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melocotón.png" width="60px" height="60px"/><p><b>Melocotón</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 208 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 260 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 312 <b class="dinero">G</b></p>
@@ -2153,7 +2155,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 250 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 312 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 375 <b class="dinero">G</b></p>
@@ -2167,10 +2169,10 @@
                                 </tr>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melocotón dorado.png" width="60px" height="60px"/><p><b>Melocotón</b><b>dorado</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Melocotón dorado.png" width="60px" height="60px"/><p><b>Melocotón<br>dorado</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 416 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 520 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 624 <b class="dinero">G</b></p>
@@ -2178,7 +2180,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 499 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 624 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 749 <b class="dinero">G</b></p>
@@ -2193,13 +2195,13 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="ca4"> <!-- 04 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plantula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de plántula</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
                     
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Manzana.png" width="60px" height="60px"/><p><b>Manzana</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Manzana.png" width="60px" height="60px"/><p><b>Manzana</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 225 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 281 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 338 <b class="dinero">G</b></p>
@@ -2207,7 +2209,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 270 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 338 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 405 <b class="dinero">G</b></p>
@@ -2221,10 +2223,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Manzana dorada.png" width="60px" height="60px"/><p><b>Manzana</b><b>dorada</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Manzana dorada.png" width="60px" height="60px"/><p><b>Manzana<br>dorada</b></p></div></td>
 
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 450 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 563 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 675 <b class="dinero">G</b></p>
@@ -2232,7 +2234,7 @@
                                     </td>
 
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 540 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 675 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 810 <b class="dinero">G</b></p>
@@ -2246,10 +2248,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Uvas.png" width="60px" height="60px"/><p><b>Uvas</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Uvas.png" width="60px" height="60px"/><p><b>Uvas</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 200 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 250 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 300 <b class="dinero">G</b></p>
@@ -2257,7 +2259,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 240 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 300 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 360 <b class="dinero">G</b></p>
@@ -2271,10 +2273,10 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aceituna.png" width="60px" height="60px"/><p><b>Aceituna</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Otros/Cultivos/Aceituna.png" width="60px" height="60px"/><p><b>Aceituna</b></p></div></td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 120 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 150 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 180 <b class="dinero">G</b></p>
@@ -2282,7 +2284,7 @@
                                     </td>
                                     
                                     <td style="font-weight: bold">
-                                <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
+                                        <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
                                             <p style="margin: 0;">(<b class="s1" style="font-size: 1.2em;">★</b> 0) <b>=></b> 144 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s3" style="font-size: 1.2em;">★</b> 5) <b>=></b> 180 <b class="dinero">G</b></p>
                                             <p style="margin: 0;">(<b class="s4" style="font-size: 1.2em;">★</b> 10) <b>=></b> 216 <b class="dinero">G</b></p>
@@ -2296,6 +2298,7 @@
                                 </tr>
                             </table>
                         </div>
+
                         <div style="display: flex; flex-direction: column;">
                             <button class="btn_scroll" onclick="ScrollbuttonCultivos('arriba,ca');">↑</button>
                             <button class="btn_scroll" onclick="ScrollbuttonCultivos('abajo,ca');">↓</button>
@@ -2303,16 +2306,16 @@
                     </div>
                 </details>
 
-                <details style="margin-bottom: 20px;"> <!-- Lista de cultivos de setas -->
-                    <summary class="prin">Lista de Setas</summary>
-                    
+                <details> <!-- Lista de cultivos de setas -->
+                    <summary class="summary_general summary_general_fin">Lista de Setas</summary>
+
                     <div style="display: flex; justify-content: center; margin: 15px auto 25px;">
                         <div>
                             <table class="data" style="margin:0;" id="cs1"> <!-- 01 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de esporas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de esporas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta shiitake.png" width="60px" height="60px"/><p><b>Seta</b><b>shiitake</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta shiitake.png" width="60px" height="60px"/><p><b>Seta<br>shiitake</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2341,7 +2344,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta shimeji.png" width="60px" height="60px"/><p><b>Seta</b><b>shimeji</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta shimeji.png" width="60px" height="60px"/><p><b>Seta<br>shimeji</b></p></div></td>
 
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2369,7 +2372,7 @@
                                 </tr>
         
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta de cardo.png" width="60px" height="60px"/><p><b>Seta de</b><b>cardo</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta de cardo.png" width="60px" height="60px"/><p><b>Seta de<br>cardo</b></p></div></td>
 
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2398,10 +2401,10 @@
                             </table>
 
                             <table class="data" style="margin: 0; display:none" id="cs2"> <!-- 02 -->
-                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de esporas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Producción</th><th style="width: 3.7em;">Tiempo</th>
+                                <tr><th style="width: 126px">Cultivos</th><th style="width: 9.5em">Precio del cultivo</th><th style="width: 9.5em">Precio de esporas</th><th style="width: 5em;">Estación</th><th style="width: 5.41em;">Cantidad</th><th style="width: 3.7em;">Tiempo</th>
 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta de coral.png" width="60px" height="60px"/><p><b>Seta de</b><b>coral</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta de coral.png" width="60px" height="60px"/><p><b>Seta de<br>coral</b></p></div></td>
 
                                     <td style="font-weight: bold;">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2430,7 +2433,7 @@
                                 </tr>
                                 
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta común.png" width="60px" height="60px"/><p><b>Seta</b><b>común</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Seta común.png" width="60px" height="60px"/><p><b>Seta<br>común</b></p></div></td>
 
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2458,7 +2461,7 @@
                                 </tr>
         
                                 <tr>
-                                    <td style="text-align:center;"><div class="cont_obj_cult"><div><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Hongo pino.png" width="60px" height="60px"/><p><b>Hongo</b><b>pino</b></p></div></div></td>
+                                    <td><div class="td_objetos"><img src="/Guia-de-SOS-POOT/IMG/Reparaciones/Setas/Hongo pino.png" width="60px" height="60px"/><p><b>Hongo<br>pino</b></p></div></td>
 
                                     <td style="font-weight: bold">
                                         <div style="display: flex; flex-direction: column; align-items: center; line-height: 1.7em;">
@@ -2486,6 +2489,7 @@
                                 </tr>
                             </table>
                         </div>
+
                         <div style="display: flex; flex-direction: column;">
                             <button class="btn_scroll" onclick="ScrollbuttonCultivos('arriba,cs');">↑</button>
                             <button class="btn_scroll" onclick="ScrollbuttonCultivos('abajo,cs');">↓</button>
@@ -2493,9 +2497,9 @@
                     </div>
                 </details>
             </main>
-            
+
             <div id="footer"></div>
         </div>
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de encriptar y desencriptar de la pagina-->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de la pagina -->
     </body>
 </html>
