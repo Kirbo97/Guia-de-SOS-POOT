@@ -137,23 +137,50 @@
     .modal_calendario h3 { margin: 13px 0 !important; }
 
     .modal_calendario p b { font-size: var(--tamaño-texto) !important; }
+
+    .modal_tit{ margin-top: 11px !important; }
+
     /* #endregion */
     /* *************************** */
 
 
+    /* ************************** */
+    /* #region Diseños de Tablas  */
+    /* ************************** */
 
+    main .lis_est_bot { flex-direction: column-reverse !important; }
+
+    main div.est_bot_01 { display: none !important; }
+
+    main div.est_bot_02 { display: flex !important; }
+
+    main div.est_bot_02 .btn_scroll { 
+        width: 50% !important; 
+        font-size: 12px !important; 
+        padding: 2px 6px !important; 
+    }
+
+    .data tr th { font-size: 7px !important; }
     
-
     div.td_objetos p {
-     text-align: center;
-        margin: 0 5px;
+        text-align: center !important; 
+        margin: 0 5px !important; 
     }
 
     div.td_objetos p b {
-        text-align: inherit;
-        font-size: 13.5px;
-        line-height: 0;
+        text-align: inherit !important; 
+        font-size: 7px !important; 
+        line-height: 0 !important; 
     }
+
+    div.td_objetos img {
+        width:28px !important;
+        height: 28px !important;
+    }
+
+
+    /* #endregion */
+    /* ************************** */
 }
 
 /* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono y que este en vertical*/

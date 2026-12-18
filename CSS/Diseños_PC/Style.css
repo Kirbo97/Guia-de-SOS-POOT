@@ -115,7 +115,7 @@ h2, .summary_h2 {
 }
 
 /* evitar que los títulos se expandan fuera del contenido */
-h3 , summary {
+h3 , summary,.modal_tit {
 	border-bottom:none;
     font-weight: bold;
 	color: #E83;

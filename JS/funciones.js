@@ -223,9 +223,9 @@ function cambiar_pag_peces(num,i,x) {
 
     // Ocultar todas las listas
     for(i;i<=x;i++){ 
-        if(num>=4 && x==3){
+        if(num>=5 && x==4){
             document.getElementById("lista"+(i+3)).style.display="none"; 
-        } else if(num<=3) {
+        } else if(num<=4) {
             document.getElementById("lista"+i).style.display="none";
         }
     }

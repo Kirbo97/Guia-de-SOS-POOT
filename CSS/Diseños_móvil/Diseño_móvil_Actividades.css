@@ -47,10 +47,15 @@
 
     .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6.5px !important; }
     
-    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
-    .pag_cult table tr td:nth-child(1) p b, .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
-        font-size: 7px !important;
+    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6px !important; }
+    
+    .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
+    .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
+        font-size: 5.78px !important;
     }
+
+    .pag_cult table tr td:nth-child(2), .pag_cult table tr td:nth-child(3) { text-align: start !important; }
+
     /* #endregion */
     /* ***************** */
 
@@ -64,14 +69,30 @@
 
     .pesc_guard tr th:nth-child(1) { width: 45px !important; }
 
-    .pesc_guard tr td:nth-child(5) img {
+    .pesc_guard tr td:nth-child(4) img {
         width:20px !important;
         height: 20px !important;
     }
 
+    .pag_pesc dialog h3 { margin-top: 10px !important; }
+
+    .pag_pesc dialog table tr th:nth-child(4) { width: auto !important; }
+
+    .pag_pesc dialog table tr th:nth-child(1) { width: 40px !important; }
+
+    .pag_pesc dialog table tr th:nth-child(2), .pag_pesc dialog table tr th:nth-child(3) { width: 50px !important; }
+
     /* #endregion */
     /* ************** */
 
+    /* **************** */
+    /* #region Minería  */
+    /* **************** */
+
+    .inicio {
+        width: 250px !important;
+        height: 130px !important;
+    }
     
 }
 
