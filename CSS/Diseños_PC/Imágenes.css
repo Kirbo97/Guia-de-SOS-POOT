@@ -79,6 +79,15 @@
     transition: opacity 0.8s ease; /* Transición suave de opacidad */
 }
 
+.mina_malos {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
 /* se crea la ID "boxsort" para que se ocupe de posicionar la imagen dentro de la caja*/
 #boxsort,#boxsort_martri,#boxsort_PE,#boxsort_esp{ text-align:center;}
 

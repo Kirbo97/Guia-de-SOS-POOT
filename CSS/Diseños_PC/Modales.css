@@ -20,6 +20,11 @@ dialog {
     margin: auto;
 }
 
+.modal_margen { 
+    padding: 0 45px 30px;
+    margin: 0;
+}
+
 .modal_calendario { width: 900px; }
 
 .modal_lugar { width: 66em; }

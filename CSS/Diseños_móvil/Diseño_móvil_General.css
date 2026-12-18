@@ -140,6 +140,8 @@
 
     .modal_tit{ margin-top: 11px !important; }
 
+    .modal_margen { padding: 0 34px 0 18px !important; }
+
     /* #endregion */
     /* *************************** */
 
@@ -161,10 +163,13 @@
     }
 
     .data tr th { font-size: 7px !important; }
+
+    td div.td_objetos, th div.td_objetos { row-gap: 6px !important; }
     
     div.td_objetos p {
         text-align: center !important; 
         margin: 0 5px !important; 
+        row-gap: 10px !important; 
     }
 
     div.td_objetos p b {
@@ -177,7 +182,6 @@
         width:28px !important;
         height: 28px !important;
     }
-
 
     /* #endregion */
     /* ************************** */

@@ -93,6 +93,13 @@
         width: 250px !important;
         height: 130px !important;
     }
+
+    .mina_malos { margin: 10px auto 0 !important; }
+
+    .mina_malos .top_novato img,.mina_malos .top_inter img,.mina_malos .top_exper img {
+        width: 80px !important;
+        height: 70px !important;
+    }
     
 }
 
