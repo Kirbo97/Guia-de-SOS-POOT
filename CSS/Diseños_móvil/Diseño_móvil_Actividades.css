@@ -13,13 +13,13 @@
 
     .cont_box_menu { 
         align-items: center !important;
-        column-gap: 25px !important;
+        column-gap: 20px !important;
         row-gap: 10px !important;
         justify-content: space-between !important;
         margin-bottom: 10px !important;
     }
 
-    .box_menu { max-width:70px !important; }
+    .box_menu { max-width:60px !important; }
     
     div .box_menu { 
         margin: 0 !important; 
@@ -39,8 +39,6 @@
         width: auto !important;
     }
 
-    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6px !important; }
-    
     .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
     .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
         font-size: 5.78px !important;
@@ -52,8 +50,6 @@
     /* ************** */
     /* #region Pesca  */
     /* ************** */
-
-    .pag_pesc table tr td div.td_objetos p, .pag_pesc table tr td div.td_objetos p b { font-size: 6px !important; }
 
     .pag_pesc table.list_pesc tbody[id] tr th { width: 50px !important; }
 
@@ -84,23 +80,39 @@
     /* #region Minería  */
     /* **************** */
 
-    .mina_malos { margin: 10px auto 0 !important; }
-
     .mina_malos .top_novato img,.mina_malos .top_inter img,.mina_malos .top_exper img {
         width: 70px !important;
         height: 60px !important;
     }
+    /* #endregion */
+    /* **************** */
+
+    /* **************** */
+    /* #region Cocina  */
+    /* **************** */
+
+    .pag_coci table tr th:nth-child(1) { width: 15px !important; }
+
+    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: 6px !important; }
+
+    .div_ing { column-gap: 8px!important; }
+
+    /* #endregion */
+    /* **************** */
     
 }
 
 /* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono y que este en vertical*/
-@media screen and (max-height:600px) and (orientation:landscape) {
+@media screen and (max-width: 900px) and (orientation: landscape) {
 
     /* **************************** */
     /* #region Diseños Actividades  */
     /* ************************************** */
 
-    .cont_box_menu { padding: 0 5px !important; }
+    .cont_box_menu { 
+        padding: 0 5px !important;
+        column-gap: 25px !important;
+    }
 
     .box_menu { max-width: 95px !important; }
     
@@ -146,6 +158,31 @@
     /* #endregion */
     /* ************** */
 
+    /* **************** */
+    /* #region Minería  */
+    /* **************** */
 
-    
+    .pag_coci table tr th:nth-child(1) { width: inherit !important; }
+
+    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
+
+    /* #endregion */
+    /* **************** */
+
+    /* **************** */
+    /* #region Cocina  */
+    /* **************** */
+
+    .pag_coci table tr th:nth-child(1) { width: 20px !important; }
+
+    .pag_coci table tr th:nth-child(2) { width: 25px !important; }
+
+    .pag_coci table tr th:nth-child(3) { width: 35px !important; }
+
+    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
+
+    .div_ing { column-gap: 15px!important; }
+
+    /* #endregion */
+    /* **************** */
 }

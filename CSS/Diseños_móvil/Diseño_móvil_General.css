@@ -5,7 +5,7 @@
 /*Con la linea para que se adapte a la pantalla en la que se encuentra, el tamaño para el Movil es (max-width:426px), sin es linea el tamaño para Movil es (max-width:980px)*/
 
 /* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un Teléfonos: vertical y horizontal */
-@media screen and (max-width: 600px) and (orientation: portrait), screen and (max-width: 900px) and (orientation: landscape) {  
+@media screen and (max-width: 600px) and (orientation: portrait), screen and (max-width: 900px) and (orientation: landscape) { 
 
     :root { --tamaño-texto: 8px; }
 
@@ -22,7 +22,10 @@
         height: 26px !important; 
     }
 
-    .vin_nav:-webkit-any-link { font-size: 6px !important; }
+    .vin_nav:-webkit-any-link { 
+        font-size: 6px !important;
+        margin-top: 0 !important;
+    }
     /* #endregion */
     /* ************************ */
 
@@ -163,13 +166,12 @@
     
     div.td_objetos p {
         text-align: center !important; 
-        margin: 4px 0 !important; 
-        row-gap: 10px !important; 
+        margin: 4px 0 !important;
     }
 
     div.td_objetos p b {
         text-align: inherit !important; 
-        font-size: 7px !important; 
+        font-size: 6px !important; 
         line-height: 9px !important; 
     }
 
@@ -194,8 +196,8 @@
     nav { padding: 5px 5px 0 !important; }
 
     nav img {
-        width: 37px !important; 
-        height: 37px !important; 
+        width: 30px !important; 
+        height: 30px !important; 
     }
 
     .vin_nav:-webkit-any-link { font-size: 10px !important; }
@@ -251,6 +253,11 @@
 
     .left { margin-right: 20px !important ; }
 
+    .center {
+        width: 350px !important;
+        height: 150px !important;
+    }
+
     .btn_scroll{ font-size: inherit !important; }
     /* #endregion */
     /* ************************** */
@@ -269,9 +276,10 @@
         font-size: 12px !important;
     }
 
-    div.td_objetos p { row-gap: 15px !important;  }
-
-    div.td_objetos p b { line-height: 15px !important; }
+    div.td_objetos p b {
+        line-height: 15px !important;
+        font-size: inherit !important;
+    }
 
     /* #endregion */
     /* ************************** */

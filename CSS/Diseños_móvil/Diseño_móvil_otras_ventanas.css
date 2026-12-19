@@ -159,7 +159,7 @@
 }
 
 /* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono y que este en vertical*/
-@media screen and (max-width: 900px) and (orientation: landscape){
+@media screen and (max-width: 900px) and (orientation: landscape) {
 
     /* ********************* */
     /* #region Diseño Index  */

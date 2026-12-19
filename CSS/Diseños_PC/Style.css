@@ -308,11 +308,10 @@ tr.dat_adi_SalBell th{
 }
 
 /* La tabla con la clase "ingredientes" tendrá un ancho definido para las columnas del 4 al 5 */
-.ingredientes tr td:nth-child(4),
-.ingredientes tr td:nth-child(5),
-.ingredientes tr td:nth-child(6),
-.ingredientes tr td:nth-child(7) {
-    width: 155px;
+.div_ing {
+    display: flex;
+    column-gap: 60px;
+    justify-content: space-evenly;
 }
 
 /* Esta clase es para cuando la celda es de solo "-" */
