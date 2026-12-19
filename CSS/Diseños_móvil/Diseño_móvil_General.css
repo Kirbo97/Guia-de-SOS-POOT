@@ -91,18 +91,15 @@
         line-height: 12px !important;
     }
 
-    .data #encabezado th, .data th, #list_hamb p { font-size: calc(var(--tamaño-texto) + 1.6px) !important; }
+    .data #encabezado th, .data th, #list_hamb p { font-size: calc(var(--tamaño-texto) - 1px) !important; }
 
     .data td, .data td p, .data td p b, .data a{ 
         font-size: var(--tamaño-texto) !important; 
-        text-align: center !important; 
+        text-align: center !important;
+        line-height: 12px !important;
     }
 
-    div.td_objetos p { text-align: center !important; }
-
     .data .td_dinero, .data .td_neutro { text-align: center !important; }
-
-    .data td, .data td p { line-height: 12px !important; }
 
     .data td li.gustos::before { padding-right: 2px !important; }
     
@@ -117,10 +114,13 @@
 
     #list_hamb { height: 1em !important; }
 
+    .center {
+        width: 250px !important;
+        height: 130px !important;
+    }
+
     .right { margin-left: 10px !important ; } 
     .left { margin-right: 10px !important ; }
-
-    div.td_objetos { row-gap: 3px !important; } /* Doy espacio de separación entre el display flex */
 
     .btn_scroll{ font-size: 16px !important; }
     /* #endregion */
@@ -145,7 +145,6 @@
     /* #endregion */
     /* *************************** */
 
-
     /* ************************** */
     /* #region Diseños de Tablas  */
     /* ************************** */
@@ -161,25 +160,21 @@
         font-size: 12px !important; 
         padding: 2px 6px !important; 
     }
-
-    .data tr th { font-size: 7px !important; }
-
-    td div.td_objetos, th div.td_objetos { row-gap: 6px !important; }
     
     div.td_objetos p {
         text-align: center !important; 
-        margin: 0 5px !important; 
+        margin: 4px 0 !important; 
         row-gap: 10px !important; 
     }
 
     div.td_objetos p b {
         text-align: inherit !important; 
         font-size: 7px !important; 
-        line-height: 0 !important; 
+        line-height: 9px !important; 
     }
 
     div.td_objetos img {
-        width:28px !important;
+        width: 28px !important;
         height: 28px !important;
     }
 
@@ -256,9 +251,28 @@
 
     .left { margin-right: 20px !important ; }
 
-    div.td_objetos { row-gap: 5px !important; } /* Doy espacio de separación entre el display flex */
-
     .btn_scroll{ font-size: inherit !important; }
+    /* #endregion */
+    /* ************************** */
+
+    /* ************************** */
+    /* #region Diseños de Tablas  */
+    /* ************************** */
+
+    main .lis_est_bot { flex-direction: row !important; }
+
+    main div.est_bot_02 { display: none !important; }
+
+    main div.est_bot_01 { display: flex !important; }
+
+    main div.est_bot_01 .btn_scroll {
+        font-size: 12px !important;
+    }
+
+    div.td_objetos p { row-gap: 15px !important;  }
+
+    div.td_objetos p b { line-height: 15px !important; }
+
     /* #endregion */
     /* ************************** */
 }

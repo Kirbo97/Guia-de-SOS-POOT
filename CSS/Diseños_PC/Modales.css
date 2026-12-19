@@ -34,6 +34,8 @@ dialog {
     margin-right: 25px;
 }
 
+.modal_recetas { width: 900px; }
+
 .tit_1{ color:rgb(217, 0, 255); }
 
 .btn {

@@ -34,27 +34,17 @@
     /* #region Cultivos  */
     /* ***************** */
 
-    div.td_objetos p { margin: 0 !important;}
-
-    .pag_cult table tr:nth-child(1) th  { font-size: 7px !important; }
-
     .pag_cult table tr th:nth-child(1), .pag_cult table tr th:nth-child(5),
     .pag_cult table tr th:nth-child(6) {
         width: auto !important;
     }
 
-    .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: 7px !important; }
-
-    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6.5px !important; }
-    
     .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: 6px !important; }
     
     .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
     .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
         font-size: 5.78px !important;
     }
-
-    .pag_cult table tr td:nth-child(2), .pag_cult table tr td:nth-child(3) { text-align: start !important; }
 
     /* #endregion */
     /* ***************** */
@@ -63,24 +53,29 @@
     /* #region Pesca  */
     /* ************** */
 
-    .pag_pesc table tr th { font-size: 7px !important; }
+    .pag_pesc table tr td div.td_objetos p, .pag_pesc table tr td div.td_objetos p b { font-size: 6px !important; }
 
-    .cebos tr:nth-child(1) td, .cebos tr:nth-child(2) td, .cebos tr:nth-child(4) td, .cebos tr:nth-child(5) td { text-align: center !important; }
-
-    .pesc_guard tr th:nth-child(1) { width: 45px !important; }
-
-    .pesc_guard tr td:nth-child(4) img {
-        width:20px !important;
-        height: 20px !important;
-    }
-
-    .pag_pesc dialog h3 { margin-top: 10px !important; }
+    .pag_pesc table.list_pesc tbody[id] tr th { width: 50px !important; }
 
     .pag_pesc dialog table tr th:nth-child(4) { width: auto !important; }
 
     .pag_pesc dialog table tr th:nth-child(1) { width: 40px !important; }
 
-    .pag_pesc dialog table tr th:nth-child(2), .pag_pesc dialog table tr th:nth-child(3) { width: 50px !important; }
+    .pag_pesc dialog table tr th:nth-child(2) { width: 50px !important; }
+
+    .pag_pesc dialog table tr th:nth-child(3) { width: 40px !important; }
+
+
+    .pesc_guard tr th:nth-child(1) { width: 45px !important; }
+
+    .pesc_guard tr th:nth-child(4) { width: 50px !important; }
+
+    .pag_pesc table.pesc_guard tr td:nth-child(2) { text-align: left !important; }
+
+    .pesc_guard tr td:nth-child(4) img {
+        width: 22px !important;
+        height: 22px !important;
+    }
 
     /* #endregion */
     /* ************** */
@@ -89,16 +84,11 @@
     /* #region Minería  */
     /* **************** */
 
-    .inicio {
-        width: 250px !important;
-        height: 130px !important;
-    }
-
     .mina_malos { margin: 10px auto 0 !important; }
 
     .mina_malos .top_novato img,.mina_malos .top_inter img,.mina_malos .top_exper img {
-        width: 80px !important;
-        height: 70px !important;
+        width: 70px !important;
+        height: 60px !important;
     }
     
 }
@@ -112,11 +102,49 @@
 
     .cont_box_menu { padding: 0 5px !important; }
 
-    .box_menu { max-width:100px !important; }
+    .box_menu { max-width: 95px !important; }
     
-    .box_menu a.hiper { font-size: 12px !important; }
+    .box_menu a.hiper { font-size: 11px !important; }
     /* #endregion */
     /* **************************** */
+
+    /* ***************** */
+    /* #region Cultivos  */
+    /* ***************** */
+
+    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: inherit !important; }
+    
+    .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
+    .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
+        font-size: inherit !important;
+    }
+
+    .pag_cult table tr td:nth-child(2) div, .pag_cult table tr td:nth-child(3) div { row-gap: 6px !important; }
+
+    /* #endregion */
+    /* ***************** */
+
+    /* ************** */
+    /* #region Pesca  */
+    /* ************** */
+
+    .pag_pesc table tr td div.td_objetos p, .pag_pesc table tr td div.td_objetos p b { font-size: inherit !important; }
+
+    .pag_pesc table.list_pesc tbody[id] tr td { width: 70px !important; }
+
+    .pag_pesc dialog table tr th:nth-child(2) { width: auto !important; }
+
+    .pag_pesc dialog table tr th:nth-child(3) { width: 60px !important; }
+
+    .pesc_guard tr td:nth-child(4) img {
+        width: 35px !important;
+        height: 35px !important;
+    }
+
+    .pesc_guard tr th:nth-child(4) { width: 80px !important; }
+
+    /* #endregion */
+    /* ************** */
 
 
     
