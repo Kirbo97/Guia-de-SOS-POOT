@@ -38,7 +38,7 @@ body {
 
 /* La etiqueta "header" tendrá cierta característica */
 header{
-    border-bottom:2px solid #00AA88;
+    border-bottom: 2px solid #00AA88;
     display: flex; /* le indico que el elemento sea como un bloque (igual que la etiqueta "div") flexible y estarán en la misma linea (según como este el html) ademas cada elemento se ajustara al tamaño interno proporcionado por bloque en el que se encuentran*/
     flex-direction: row; /* le indico que los elemento del bloque flexible se organicen en fila*/
 }
@@ -49,8 +49,11 @@ b {
     font-weight:800;
 }
 
-/* se crea una clase para la etiqueta "b" para que sirva como negrilla amarilla para la letra G para referirse al dinero */
-b.dinero{
+/* se indica que la clase "dinero" de la etiqueta "span" tendrá un tipo de letra */
+span.dinero{ font-weight: bold; }
+
+/* se indica que la etiqueta "b" que esta dentro de la etiqueta "span" que tiene la clase "dinero" para que tenga negrilla amarilla para la letra G para referirse al dinero */
+span.dinero b{
     color:rgb(225, 192, 4);
     font-size: 20px;
 }
@@ -83,7 +86,7 @@ p { text-align: justify; }
     border-radius:20px;
     box-sizing:border-box;
     font-family: 'Helvetica', 'Arial', sans-serif;
-    font-size: clamp(8px, 1.5477vw, 16px);
+    font-size: clamp(8px, 1.55vw, 16px);
     height:100%;
     line-height: 1.5em;
     margin: 50px 50px; /*(arriba y abajo │ derecha y izquierda)*/
@@ -108,7 +111,7 @@ h2, .summary_h2 {
     border-bottom: 2px solid rgb(46, 170, 253);
     color: rgb(46, 170, 253);
     font-family: 'Ranchers';
-    font-size: clamp(13px, 2.5vw, 32px);
+    font-size: clamp(10px, 2.53335vw, 32px);
     letter-spacing: 0.1em;
     line-height: 1.4em;
     margin: 26.56px 0 0 0;
@@ -120,7 +123,7 @@ h3 , summary,.modal_tit {
     font-weight: bold;
 	color: #E83;
 	font-family: 'Ranchers', sans-serif;
-	font-size: clamp(11px, 2vw, 24px);
+	font-size: clamp(10px, 2.53335vw, 24px);
 	letter-spacing: 0.1em;
 	line-height: 1em;
     margin: 24px 0;

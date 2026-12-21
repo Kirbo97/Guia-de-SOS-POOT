@@ -120,10 +120,14 @@
     .center {
         width: 250px !important;
         height: 130px !important;
+        margin: 0px auto !important;
     }
 
-    .right { margin-left: 10px !important ; } 
+    .right { margin-left: 10px !important ; }
+
     .left { margin-right: 10px !important ; }
+
+    .right, .left { margin-top: 1em !important ; }
 
     .btn_scroll{ font-size: 16px !important; }
     /* #endregion */
@@ -151,6 +155,8 @@
     /* ************************** */
     /* #region Diseños de Tablas  */
     /* ************************** */
+
+    .data { margin:10px auto !important; }
 
     main .lis_est_bot { flex-direction: column-reverse !important; }
 
@@ -180,6 +186,8 @@
         height: 28px !important;
     }
 
+    div.cont_objetos { column-gap: 20px !important; }
+
     /* #endregion */
     /* ************************** */
 }
@@ -200,7 +208,7 @@
         height: 30px !important; 
     }
 
-    .vin_nav:-webkit-any-link { font-size: 10px !important; }
+    .vin_nav:-webkit-any-link { font-size: 9px !important; }
     /* #endregion */
     /* ************************ */
 
@@ -253,6 +261,8 @@
 
     .left { margin-right: 20px !important ; }
 
+    .right, .left { margin-top: 8px !important ; }
+
     .center {
         width: 350px !important;
         height: 150px !important;
@@ -280,6 +290,8 @@
         line-height: 15px !important;
         font-size: inherit !important;
     }
+
+    div.cont_objetos { column-gap: 40px !important; }
 
     /* #endregion */
     /* ************************** */

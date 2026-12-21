@@ -11,7 +11,8 @@
     /* #region Diseño Index  */
     /* ********************* */
 
-    #logo_index{ margin: 0 0 !important; }
+    #logo_index{ width:270px !important; }
+
     /* #endregion */
     /* ********************* */
 
@@ -165,9 +166,8 @@
     /* #region Diseño Index  */
     /* ********************* */
 
-    #logo_index{
-        width:400px !important;
-    }
+    #logo_index{ width:400px !important; }
+
     /* #endregion */
     /* ********************* */
     

@@ -4,6 +4,13 @@
 
 .Table_regalo{ width: 64em; }
 
+div.cont_objetos {
+    display: flex;
+    column-gap: 40px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
 td div.td_objetos, th div.td_objetos {
     display: flex;
     flex-direction: column;
@@ -24,10 +31,18 @@ div.td_objetos p b {
     line-height: 22px;
 }
 
+.cont_obj_inst {
+    display: flex; 
+    row-gap: 10px;
+    column-gap: 40px;
+    justify-content: space-evenly; 
+    align-items: center;
+    flex-wrap: wrap;
+}
+
 /* Defino la clase que sera el contenedor principal */
 .cont_obj_regalo, .cont_obj_habi, .cont_obj_duen, 
-.cont_obj_craf, .cont_obj_inst, .cont_obj_cult,
-.cont_mat_requ, .cont_obj_herra {
+.cont_obj_craf, .cont_mat_requ, .cont_obj_herra {
     padding-top: 6px;
     display: flex; 
     row-gap: 10px;
@@ -45,8 +60,7 @@ div.td_objetos p b {
 
 /* Defino las características del div que están dentro del contenedor principal */
 .cont_obj_regalo div, .cont_obj_habi div, .cont_obj_duen div,
-.cont_obj_craf div, .cont_obj_inst div, .cont_obj_herra div,
-.cont_obj_cult div, .cont_mat_requ div { 
+.cont_obj_craf div, .cont_obj_herra div, .cont_mat_requ div { 
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -66,8 +80,7 @@ div.td_objetos p b {
 
 /* Defino las características del p que están dentro del contenedor principal */
 .cont_obj_regalo p, .cont_obj_habi p, .cont_obj_duen p, 
-.cont_obj_craf p, .cont_obj_inst p, .cont_obj_herra p,
-.cont_obj_cult p, .cont_mat_requ p {
+.cont_obj_craf p, .cont_obj_herra p, .cont_mat_requ p {
     width: auto; 
     display: flex;
     margin: 1px 10px 8px;
@@ -75,8 +88,6 @@ div.td_objetos p b {
     align-items: center;
     text-align: center;
 }
-
-.cont_obj_cult p { margin: 1px 6px 8px; }
 
 /* Defino las características para los rostros que se visualizan en la tabla de regalos */
 #fascina, #encanta, #gusta {
