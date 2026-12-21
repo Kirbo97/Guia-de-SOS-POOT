@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="es"> 
     <head>
-        <meta charset="UTF-8">   <!-- Para usar la escritura latina -->
-        <title>Guia de mascotas de SOS-FOMT</title> 
-        <meta name="origen" content="La informacion y parte de los diseños de la pagina pertenesen a Ushi No Tane, pero la representacion de la informacion traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
-        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Style.css" type="text/css" /> <!-- Este CSS contiene los diseños de toda las paginas -->
-        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta seccion es para colocar un icono que representa a toda la pagina en general -->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la funcion de insertar el nav y footer a la pagina-->
+        <meta charset="UTF-8"> <!-- Para usar la escritura latina -->
+        <title>Guía de mascotas de SOS-POOT</title> 
+        <meta name="origen" content="La información y parte de los diseños de la pagina pertenecen a Ushi No Tane, pero la representación de la información traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Diseños_PC/Style.css" type="text/css"/> <!-- Este CSS contiene los diseños de toda las paginas -->
+        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta sección es para colocar un icono que representa a toda la pagina en general -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la función de insertar el nav y footer a la pagina -->
     </head>
     
     <body>
@@ -19,7 +20,7 @@
             <header style="display: flex; justify-content: space-between;">
                 <h1>Mascotas</h1>
                 <div style="display: flex; column-gap: 3em;">
-                    <a href="/Guia-de-SOS-POOT/Paginas/Sub-paginas/Animales.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atras" class="icono" style="right:160px;"></img></a>
+                    <a href="/Guia-de-SOS-POOT/Paginas/Sub-paginas/Actividades/Animales.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atrás" class="icono" style="right:160px;"></img></a>
                     <a href="/Guia-de-SOS-POOT/index.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/home.png"  alt="home" class="icono" style="right:80px;"></img></a>
                 </div>
             </header>
@@ -28,142 +29,143 @@
 
                 <p>¡puedes tener una mascota a quien amar y cuidar! y para comprar una mascota, ve a la tienda de mascotas y habla con Bridget en su mostrador. Las mascotas no proporcionan subproductos, pero puedes llevar a tu mascota a pasear con una correa y jugar con ella usando una pelota hinchable o una pelota. También puedes inscribir a tu mascota en el Pet Derby.</p>
 
-                <p>Para desbloquear la posibilidad de comprar mascotas debes mejorar tu casa porque cuanto mas grande sea mas animales podras adoptar y solo podras adoptar un maximo de 4 mascotas...</p>
+                <p>Para desbloquear la posibilidad de comprar mascotas debes mejorar tu casa porque cuanto mas grande sea mas animales podrás adoptar y solo podrás adoptar un máximo de 4 mascotas.</p>
 
-                <ul>
-                    <li><b>Casa de registro:</b> Puedes tener solo una mascota.</li>
-                    <li><b>Casa pequeña:</b> Puedes tener hasta dos mascotas.</li>
-                    <li><b>Casa Grande:</b> Puedes tener hasta tres mascotas.</li>
-                    <li><b>Casa lujosa:</b>  Puedes tener hasta cuatro mascotas.</li>
+                <ul class="horario">
+                    <li class="gustos"><b>Casa de registro:</b> Puedes tener solo una mascota.</li>
+                    <li class="gustos"><b>Casa pequeña:</b> Puedes tener hasta dos mascotas.</li>
+                    <li class="gustos"><b>Casa Grande:</b> Puedes tener hasta tres mascotas.</li>
+                    <li class="gustos"><b>Casa lujosa:</b>  Puedes tener hasta cuatro mascotas.</li>
                 </ul>
 
                 <h2>Mascotas disponibles</h2>
 
-                <p>Hay 8 razas de perros y gatos disponibles, y 1 mascota especial (el pequeño lobo), sumando un total de 17 mascotas diferentes en el juego..</p>
+                <p>Hay 8 razas de perros y gatos disponibles, y 1 mascota especial (el pequeño lobo), sumando un total de 17 mascotas diferentes en el juego.</p>
 
-                <div id="boxsort">	 <!-- Caja de los perros -->
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p1.png" class="screenshot" width="250" height="210">
-                        <br><b>Shiba Inu</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                <div class="con_masc_tot">
+                    <div id="boxsort" class="cont_masc"> <!-- Caja de los perros -->
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p1.png" class="screenshot" width="250" height="210">
+                            <b>Shiba Inu</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p2.png" class="screenshot" width="250" height="210">
-                        <br><b>Shiba Inu negro</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p2.png" class="screenshot" width="250" height="210">
+                            <b>Shiba Inu negro</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p3.png" class="screenshot" width="250" height="210">
-                        <br><b>Shiba Inu blanco</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p3.png" class="screenshot" width="250" height="210">
+                            <b>Shiba Inu blanco</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p4.png" class="screenshot" width="250" height="210">
-                        <br><b>Pomeranio</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p4.png" class="screenshot" width="250" height="210">
+                            <b>Pomerania</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p5.png" class="screenshot" width="250" height="210">
-                        <br><b>Labrador retriever</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p5.png" class="screenshot" width="250" height="210">
+                            <b>Labrador retriever</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p6.png" class="screenshot" width="250" height="210">
-                        <br><b>Boyero de Berna</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-                    
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p7.png" class="screenshot" width="250" height="210">
-                        <br><b>Husky siberiano</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p6.png" class="screenshot" width="250" height="210">
+                            <b>Boyero de Berna</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>
+                        
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p7.png" class="screenshot" width="250" height="210">
+                            <b>Husky siberiano</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>
     
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p8.png" class="screenshot" width="250" height="210">
-                        <br><b>Collie fronterizo</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>               
-                </div>
-
-                <div id="boxsort">	 <!-- Caja de los gatos -->
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g1.png" class="screenshot" width="250" height="210">
-                        <br><b>Rayas marrones</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/p8.png" class="screenshot" width="250" height="210">
+                            <b>Collie fronterizo</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>               
                     </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g2.png" class="screenshot" width="250" height="210">
-                        <br><b>Negra</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
+                    <div id="boxsort" class="cont_masc"> <!-- Caja de los gatos -->
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g1.png" class="screenshot" width="250" height="210">
+                            <b>Rayas marrones</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g2.png" class="screenshot" width="250" height="210">
+                            <b>Negra</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g3.png" class="screenshot" width="250" height="210">
+                            <b>Blanca</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g4.png" class="screenshot" width="250" height="210">
+                            <b>Americano</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g5.png" class="screenshot" width="250" height="210">
+                            <b>Doblez escocés</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g6.png" class="screenshot" width="250" height="210">
+                            <b>Calicó</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">2.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g7.png" class="screenshot" width="250" height="210">
+                            <b>Persa</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>
+
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g8.png" class="screenshot" width="250" height="210">
+                            <b>Maine-coon</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">3.000 <b>G</b></span></font>
+                        </div>
                     </div>
 
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g3.png" class="screenshot" width="250" height="210">
-                        <br><b>Blanca</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-
-                    </div>
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g4.png" class="screenshot" width="250" height="210">
-                        <br><b>Americano</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g5.png" class="screenshot" width="250" height="210">
-                        <br><b>Doblez escocés</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g6.png" class="screenshot" width="250" height="210">
-                        <br><b>Calicó</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 2.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g7.png" class="screenshot" width="250" height="210">
-                        <br><b>Persa</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/g8.png" class="screenshot" width="250" height="210">
-                        <br><b>Maine-coon</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 3.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
-                    </div>
-                </div>
-
-                <div id="boxsort">	 <!-- Caja de los especiales -->
-                    <div class="box_mascota">
-                        <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/e1.png" class="screenshot" width="250" height="210">
-                        <br><b>Pequeño lobo</b></br>
-                        <font style="vertical-align: inherit; font-weight: bold;"> 50.000 <b style="color:rgb(225, 192, 4); font-size: 20px;">G</b> </font>
+                    <div id="boxsort" class="cont_masc"> <!-- Caja de los especiales -->
+                        <div class="box_mascota">
+                            <img src="/Guia-de-SOS-POOT/IMG/Animales/Mascota/e1.png" class="screenshot" width="250" height="210">
+                            <b>Pequeño lobo</b>
+                            <font style="vertical-align: inherit;"><span class="dinero">50.000 <b>G</b></span></font>
+                        </div>
                     </div>
                 </div>
 
                 <p>Las mascotas vivirán dentro de tu casa de campo. Saldrán solos al aire libre en los días soleados, donde deambularán por su granja sin hacer nada. Las mascotas regresan a la casa sobre las 20:00 horas. En días de lluvia las mascotas permanecerán dentro de casa todo el día. No tienes que alimentar a tus mascotas. Tampoco puedes recoger a tu mascota y sacarla de tu granja.</p>
 
                 <h2>Amistad</h2>
-                
-                <p>Puedes aumentar la afinidad de tu mascota realizando 4 actividades con tus mascotas, una vez al día . Cuando pasees a tu mascota, necesitarás pasearla durante al menos una hora para que surta efecto:</p>
 
-                <ul class="sep1">
+                <p>Puedes aumentar la afinidad de tu mascota realizando 4 actividades con tus mascotas, una vez al día. Cuando pasees a tu mascota, necesitarás hacerlo durante al menos una hora para que surta efecto:</p>
+
+                <ul class="horario">
                     <li class="gustos"><b>Acariciar:</b> Acércate a tu mascota y presiona A para acariciarla.</li>
                     <li class="gustos"><b>Paseo:</b> Elige la correa y acércate a tu mascota para pasearla. Para terminar de caminar, acérquese nuevamente a la mascota con la correa.</li>
                     <li class="gustos"><b>Juega con juguetes:</b> Mientras paseas a tu mascota, ve a un terreno abierto. Luego puedes lanzar juguetes con el botón Y. Compra juguetes en la tienda general.</li>
                     <li class="gustos"><b>Regala golosinas:</b> Dale golosinas a tus mascotas seleccionándolas y luego dárselas a tu mascota presionando Y. Compra golosinas en la tienda general.</li></li>
                 </ul>
-                
-                <p>Tu amistad con una mascota determinará su desempeño en las carreras de mascotas . Cuanto mayor sea la amistad, mejor se desempeñará la mascota, así que tenga una buena amistad con su mascota antes de enviarla a una carrera de mascotas.</p>
 
+                <p>Tu amistad con una mascota determinará su desempeño en las carreras de mascotas . Cuanto mayor sea la amistad, mejor se desempeñará la mascota, así que tenga una buena amistad con su mascota antes de enviarla a una carrera de mascotas.</p>
 	        </main>
             
             <div id="footer"></div>
