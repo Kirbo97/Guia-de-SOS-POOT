@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="es"> 
     <head>
-        <meta charset="UTF-8">   <!-- Para usar la escritura latina -->
-        <title>Guia de Linh de SOS-FOMT</title> 
-        <meta name="origen" content="La informacion y parte de los diseños de la pagina pertenesen a Ushi No Tane, pero la representacion de la informacion traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
-        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Style.css" type="text/css" /> <!-- Este CSS contiene los diseños de toda las paginas -->
-        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta seccion es para colocar un icono que representa a toda la pagina en general -->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la funcion de insertar el nav y footer a la pagina-->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de encriptar y desencriptar de la pagina-->
+        <meta charset="UTF-8"> <!-- Para usar la escritura latina -->
+        <title>Guía de Linh de SOS-POOT</title> 
+        <meta name="origen" content="La información y parte de los diseños de la pagina pertenecen a Ushi No Tane, pero la representación de la información traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
+        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Diseños_PC/Style.css" type="text/css"/> <!-- Este CSS contiene los diseños de toda las paginas -->
+        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta sección es para colocar un icono que representa a toda la pagina en general -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la función de insertar el nav y footer a la pagina -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de la pagina -->
     </head>
     
     <body> 
@@ -20,7 +20,7 @@
             <header style="display: flex; justify-content: space-between;">
                 <h1>Linh</h1> 
                 <div style="display: flex; column-gap: 3em;">
-                    <a href="/Guia-de-SOS-POOT/Paginas/Personajes.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atras" class="icono" style="right:160px;"></img></a>
+                    <a href="/Guia-de-SOS-POOT/Paginas/Personajes.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atrás" class="icono" style="right:160px;"></img></a>
                     <a href="/Guia-de-SOS-POOT/index.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/home.png"  alt="home" class="icono" style="right:80px;"></img></a>
                 </div>
             </header>
@@ -39,7 +39,7 @@
                 <p>Fuera del trabajo, se lleva bien con Cindy y Mikey.</p>
 
                 <table class="data" style="margin: 30px auto">
-                    <tr><th><p style="margin: 0 5px;">Cumpleaños</p></th><td class="perso" colspan="3"><b>12 de Primavera</b></td></tr>
+                    <tr id="encabezado"><th><p style="margin: 0 5px;">Cumpleaños</p></th><td class="perso" colspan="3"><b>12 de Primavera</b></td></tr>
                     <tr>
                         <th>Familia</th>
                         <td style="text-align: center;">
@@ -50,7 +50,7 @@
 
                 <table class="data">
                     <div><!-- H soltera -->
-                        <tr><th colspan="2">Horario como soltera</th></tr>
+                        <tr id="encabezado"><th colspan="2">Horario como soltera</th></tr>
 
                         <tr>
                             <td style="width: 11.5em; text-align: center;"><b>Martes a Domingo</b></td>
@@ -79,7 +79,7 @@
                     </div>
 
                     <div><!-- H casada -->
-                        <tr><th colspan="2">Horario como casada</th></tr>
+                        <tr id="encabezado"><th colspan="2">Horario como casada</th></tr>
                         
                         <tr>
                             <td style="text-align: center;"><b>Martes a Domingo</b></td>
@@ -116,11 +116,11 @@
                 <p>La mejor forma de mejorar la amistad y el afecto con los aldeanos o candidatos a matrimonio es siempre regalarles las cosas que le gusta una vez por día, aqui se mustra los regalos que puedes darle a este personaje.</p>
 
                 <table class="data Table_regalo">
-                    <tr> <!-- Fasina -->
+                    <tr> <!-- fascina -->
                         <th id="estado1">
-                            <div id="fasina">
+                            <div id="fascina">
                                 <div style="font-size: 3em;">&#128525;</div>
-                                <div style="margin-top: 1.5em;">Fasina</div>
+                                <div style="margin-top: 1.5em;">fascina</div>
                             </div>
                         </th>
 
@@ -303,9 +303,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 1: Viejos y nuevos amigos</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen.</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen.</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
         
@@ -314,8 +314,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 1 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 1 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -327,9 +327,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 2: La percepción de Nguyen</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -338,8 +338,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 2 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 2 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -351,9 +351,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 3: ¿Dónde está el hogar?</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -362,8 +362,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 3 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 3 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -375,9 +375,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 4: Azulejo</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -386,8 +386,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 4 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 4 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -399,9 +399,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 5: Una flor rara</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -410,8 +410,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 5 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 5 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -423,14 +423,14 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 6: Confesar tus verdaderos sentimientos</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Cualquier</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">Cualquier</td></tr>
-                                <tr><th>Clima</th><td style="text-align: center;">Cualquier</td></tr>
-                                <tr><th>Requisito</th><td><ul class="horario">
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Cualquier</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">Cualquier</td></tr>
+                                <tr id="encabezado"><th>Clima</th><td style="text-align: center;">Cualquier</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario">
                                         <li class="gustos">Tener 6 &#10084; o más.</li>
                                         <li class="gustos">El jugador ha visto todos los episodios anteriores del corazón.</li>
                                 </ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -442,9 +442,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 7: Cartas a Sandra</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -453,11 +453,11 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario">
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario">
                                         <li class="gustos">Tener 7 &#10084; o más.</li>
                                         <li class="gustos">El jugador está saliendo con Linh.</li>
                                 </ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -469,9 +469,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 8: Consejos de amistad</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Bosque</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Bosque</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -480,11 +480,11 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario">
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario">
                                         <li class="gustos">Tener 8 &#10084; o más.</li>
                                         <li class="gustos">El jugador está saliendo con Linh.</li>
                                 </ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -496,9 +496,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 9: Forrajeo forestal</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Floristería Nguyen</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -507,11 +507,11 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario">
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario">
                                         <li class="gustos">Tener 9 &#10084; o más.</li>
                                         <li class="gustos">El jugador está saliendo con Linh.</li>
                                 </ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -523,9 +523,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Evento 10: ¿Quieres casarte conmigo?</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Cualquier</td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">Cualquier</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Cualquier</td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">Cualquier</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -534,11 +534,11 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario">
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario">
                                         <li class="gustos">Tener 10 &#10084; o más.</li>
                                         <li class="gustos">El jugador ha visto todos los episodios anteriores del corazón.</li>
                                 </ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -553,11 +553,11 @@
                             <p>Las deciciones que tomes en este evento en este evento puede influir tu relación con este personaje por lo que es recomendable escoger "Si".</p>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td class="td_neutro">—</td></tr>
-                                <tr><th>Hora</th><td class="td_neutro">—</td></tr>
-                                <tr><th>Clima</th><td class="td_neutro">—</td></tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">El jugador ha visto el evento de propuesta de Linh y el evento <b>Elige tu vestimenta</b> de Víctor.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Hora</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Clima</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">El jugador ha visto el evento de propuesta de Linh y el evento <b>Elige tu vestimenta</b> de Víctor.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -578,7 +578,7 @@
                             <div style="padding: 0 45px 30px; margin: 0;">
                                 <h3 class="modal_tit">Evento de casados 1: Desayuno juntos</h3>
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera</td>
@@ -601,7 +601,7 @@
                                 <p>Las deciciones que tomes en este evento influira tu relacio con este personaje.</p>
 
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">19:00 - 20:59</td><td style="text-align: center;">Cualquiera.</td>
@@ -627,7 +627,7 @@
                                 <p>Las deciciones que tomes en este evento influira tu relacio con este personaje.</p>
 
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">19:00 - 20:59</td><td style="text-align: center;">Cualquiera.</td>
@@ -651,7 +651,7 @@
                                 <h3 class="modal_tit">Evento de casados 4: Un socio preocupado</h3>
 
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">23:00 - 01:59</td><td style="text-align: center;">Cualquiera.</td>
@@ -680,7 +680,7 @@
                                 <p>El <b>recuento de niños</b> son puntos ocultos que podrás optener cada día después de casarte y también por acostarte antes de las 11:59 pm (incluso si es por desmayarte), en ambos casos sumará 1 punto por lo que cada día podrás conseguir 2 puntos.</p>
             
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -707,7 +707,7 @@
                                 <p>El <b>recuento de niños</b> son puntos ocultos que podrás optener cada día después de casarte y también por acostarte antes de las 11:59 pm (incluso si es por desmayarte), en ambos casos sumará 1 punto por lo que cada día podrás conseguir 2 puntos.</p>
             
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -726,7 +726,7 @@
                                 <h3 class="modal_tit">Evento de familia 3: Un sueño hecho realidad</h3>
 
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -745,7 +745,7 @@
                                 <h3 class="modal_tit">Evento de familia 4: ¡En movimiento!</h3>
 
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -764,7 +764,7 @@
                                 <h3 class="modal_tit">Evento de familia 5: Un pequeño paso para el niño</h3>
     
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -783,7 +783,7 @@
                                 <h3 class="modal_tit">Evento de familia 6: Todo crecido</h3>
     
                                 <table class="data" style="margin: 0 auto;">
-                                    <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                    <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 125px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                     
                                     <tr>
                                         <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera.</td>
@@ -808,7 +808,7 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Feliz aniversario</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                 
                                 <tr>
                                     <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td class="td_neutro">—</td>
@@ -829,7 +829,7 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Deseos de cumpleaños (Cita)</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                 
                                 <tr>
                                     <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera</td>
@@ -846,7 +846,7 @@
                             <h3 class="modal_tit">Deseos de cumpleaños (Casado)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                 
                                 <tr>
                                     <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera</td>
@@ -869,7 +869,7 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Un año mayor</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 145px;">Hora</th><th style="width: 120px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th>
                                 
                                 <tr>
                                     <td style="text-align: center;">Tu casa</td><td style="text-align: center;">Al despertar</td><td style="text-align: center;">Cualquiera</td>
@@ -889,7 +889,7 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Una sorpresa inesperada (Cita)</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -906,7 +906,7 @@
                             <h3 class="modal_tit">Estrategia de caza (Casado)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -929,7 +929,7 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit">Admirando la vista (Cita)</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -945,7 +945,7 @@
                             
                             <h3 class="modal_tit">Un secreto de Verano (Casado)</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -969,7 +969,7 @@
                             <h3 class="modal_tit">Unidos por las luces (Cita)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -986,7 +986,7 @@
                             <h3 class="modal_tit">Iluminar el cielo (Casado)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -1010,7 +1010,7 @@
                             <h3 class="modal_tit">Una hoguera acogedora (Cita)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>
@@ -1027,7 +1027,7 @@
                             <h3 class="modal_tit">Bonitas esculturas (Casado)</h3>
 
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
+                                <tr id="encabezado"><th><p style="margin: 0 5px;">Ubicación</p></th><th style="width: 80px;">Hora</th><th style="width: 80px;">Clima</th><th>Requisito</th><th><p style="margin: 0 5px;">Extra</p></th></tr>
                                 
                                 <tr>
                                     <td class="td_neutro">—</td><td class="td_neutro">—</td><td class="td_neutro">—</td>

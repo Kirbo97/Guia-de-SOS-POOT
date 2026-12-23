@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="es"> 
     <head>
-        <meta charset="UTF-8">   <!-- Para usar la escritura latina -->
-        <title>Guia de Lars de SOS-POOT</title> 
-        <meta name="origen" content="La informacion y parte de los diseños de la pagina pertenesen a Ushi No Tane, pero la representacion de la informacion traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
-        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Style.css" type="text/css" /> <!-- Este CSS contiene los diseños de toda las paginas -->
-        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta seccion es para colocar un icono que representa a toda la pagina en general -->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la funcion de insertar el nav y footer a la pagina-->
-        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de encriptar y desencriptar de la pagina-->
+        <meta charset="UTF-8"> <!-- Para usar la escritura latina -->
+        <title>Guía de Lars de SOS-POOT</title> 
+        <meta name="origen" content="La información y parte de los diseños de la pagina pertenecen a Ushi No Tane, pero la representación de la información traducida, funciones y diseños modificados y añadidos son de mi propio criterio"/>
+        <link rel="stylesheet" href="/Guia-de-SOS-POOT/CSS/Diseños_PC/Style.css" type="text/css"/> <!-- Este CSS contiene los diseños de toda las paginas -->
+        <link rel="shortcut icon" href="/Guia-de-SOS-POOT/IMG/Iconos/Kirbo.ico"/> <!-- Esta sección es para colocar un icono que representa a toda la pagina en general -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/include.js" defer></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene la función de insertar el nav y footer a la pagina -->
+        <script type="text/javascript" src="/Guia-de-SOS-POOT/JS/funciones.js"></script> <!-- Conecta el archivo js para ser usado en la pagina --><!-- Este sj contiene las funciones de la pagina -->
     </head>
     
     <body> 
@@ -20,7 +20,7 @@
             <header style="display: flex; justify-content: space-between;">
                 <h1>Lars</h1> 
                 <div style="display: flex; column-gap: 3em;">
-                    <a href="/Guia-de-SOS-POOT/Paginas/Personajes.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atras" class="icono" style="right:160px;"></img></a>
+                    <a href="/Guia-de-SOS-POOT/Paginas/Personajes.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/atras.png"  alt="atrás" class="icono" style="right:160px;"></img></a>
                     <a href="/Guia-de-SOS-POOT/index.html"><img src="/Guia-de-SOS-POOT/IMG/Iconos/home.png"  alt="home" class="icono" style="right:80px;"></img></a>
                 </div>
             </header>
@@ -38,7 +38,7 @@
                 <p>Es el mejor amigo de Damon , a quien considera casi como un segundo hermano. También tiene una relación con Beth, de quien se enamoró a primera vista. Le gusta leer, escuchar música y todo lo que tenga que ver con las motocicletas.</p>
 
                 <table class="data" style="margin: 30px auto">
-                    <tr><th><p style="margin: 0 5px;">Cumpleaños</p></th><td class="perso"><b>27 de Otoño</b></td></tr>
+                    <tr id="encabezado"><th><p style="margin: 0 5px;">Cumpleaños</p></th><td class="perso"><b>27 de Otoño</b></td></tr>
 
                     <tr>
                         <th>Familia</th>
@@ -49,7 +49,7 @@
                 </table>
 
                 <table class="data">
-                    <tr><th rowspan="3"><p style="margin: 0 5px;">Horario</p></th>
+                    <tr id="encabezado"><th rowspan="3"><p style="margin: 0 5px;">Horario</p></th>
                         <td style="text-align:center; width: 11.5em;"><b>Miércoles a Lunes</b></td>
                         <td style="text-align:justify; padding: 6px 10px;">Lars empezará su día en la <b class="lugar">Tienda de herramienta</b> de <b class="hora">06:30 - 08:00</b>, para luego dirigirse al <b class="lugar">Bosque</b> de <b class="hora">09:00 - 12:00</b> y finalmente se quedara por el resto del día en la <b class="lugar">Tienda de herramienta</b> llegando a las <b class="hora">13:00</b>.</td>
                     </tr>
@@ -81,11 +81,11 @@
                 <p>La mejor forma de mejorar la amistad y el afecto con los aldeanos o candidatos a matrimonio es siempre regalarles las cosas que le gusta una vez por día, aqui se mustra los regalos que puedes darle a este personaje.</p>
 
                 <table class="data Table_regalo">
-                    <tr> <!-- Fasina -->
+                    <tr> <!-- fascina -->
                         <th id="estado1">
-                            <div id="fasina">
+                            <div id="fascina">
                                 <div style="font-size: 3em;">&#128525;</div>
-                                <div style="margin-top: 1.5em;">Fasina</div>
+                                <div style="margin-top: 1.5em;">fascina</div>
                             </div>
                         </th>
 
@@ -178,9 +178,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit tit_1">Evento 1: La motocicleta perdida de Lars</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Bosque</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Bosque</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -189,8 +189,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 1 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 1 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -202,9 +202,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit tit_1">Evento 2: Paseo a lo largo</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Tienda de herramienta</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Tienda de herramienta</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -213,8 +213,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 4 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 4 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -226,9 +226,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit tit_1">Evento 3: La inseguridad de Beth</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Restaurante El Cabo</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Restaurante El Cabo</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -237,8 +237,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 7 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 7 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>
@@ -250,9 +250,9 @@
                         <div style="padding: 0 45px 30px; margin: 0;">
                             <h3 class="modal_tit tit_1">Evento 4: Adquisición hostil</h3>
                             <table class="data" style="margin: 0 auto;">
-                                <tr><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Plaza</p></td></tr>
-                                <tr><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
-                                <tr><th>Clima</th>
+                                <tr id="encabezado"><th style="width: 100px;">Ubicación</th><td><p style="text-align: center; margin: 0 5px;">Plaza</p></td></tr>
+                                <tr id="encabezado"><th>Hora</th><td style="text-align: center;">08:00 am - 05:59 pm.</td></tr>
+                                <tr id="encabezado"><th>Clima</th>
                                     <td><div style="display: flex; justify-content: space-evenly; align-items: center; margin-top: 4px;">
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Soleado.png" width="40px" height="40px" title="Soleado"/></div>
                                         
@@ -261,8 +261,8 @@
                                         <div style="margin: 0 6px;"><img src="/Guia-de-SOS-POOT/IMG/Otros/Climas/Nevado.png" width="40px" height="40px" title="Nevado"/></div>
                                     </div></td>
                                 </tr>
-                                <tr><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 10 &#10084; o más.</li></ul></td></tr>
-                                <tr><th>Extra</th><td class="td_neutro">—</td></tr>
+                                <tr id="encabezado"><th>Requisito</th><td><ul class="horario"><li class="gustos">Tener 10 &#10084; o más.</li></ul></td></tr>
+                                <tr id="encabezado"><th>Extra</th><td class="td_neutro">—</td></tr>
                             </table>
                         </div>
                     </dialog>

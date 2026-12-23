@@ -88,7 +88,7 @@
                 <p><i>Nota: Seleccione una de la lista del recuadro.</i></p>
 
                 <table class="data list_pesc">
-                    <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                    <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                         <div style="display:flex;justify-content:space-around;align-items:center;">
                             <p onclick="cambiar_lista(1,4)" style="cursor: pointer;">Lista 1</p>
                             <p onclick="cambiar_lista(2,4)" style="cursor: pointer;">Lista 2</p>
@@ -98,7 +98,7 @@
                     </th></tr>
 
                     <tbody id="lista1" style="display: none;"> <!-- Lista 1 -->
-                        <tr><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 1</th></tr>
+                        <tr id="encabezado"><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 1</th></tr>
 
                         <tr id="encabezado">
                             <th style="width: 50px;  text-align: center;">Nº</th>
@@ -187,7 +187,7 @@
                     </tbody>
 
                     <tbody id="lista2" style="display: none;"> <!-- Lista 2 -->
-                        <tr><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 2</th></tr>
+                        <tr id="encabezado"><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 2</th></tr>
 
                         <tr id="encabezado">
                             <th style="width: 50px;  text-align: center;">Nº</th>
@@ -276,7 +276,7 @@
                     </tbody>
 
                     <tbody id="lista3" style="display: none;"> <!-- Lista 3 -->
-                        <tr><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 3</th></tr>
+                        <tr id="encabezado"><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 3</th></tr>
 
                         <tr id="encabezado">
                             <th style="width: 50px;  text-align: center;">Nº</th>
@@ -366,7 +366,7 @@
                     </tbody>
 
                     <tbody id="lista4" style="display: none;"> <!-- Lista 4 -->
-                        <tr><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 4</th></tr>
+                        <tr id="encabezado"><th style="height: 2em; width: 51em; background-color:#34d389;" colspan="6">Lista 4</th></tr>
 
                         <tr id="encabezado">
                             <th style="width: 50px;  text-align: center;">Nº</th>
@@ -413,7 +413,7 @@
                     <summary class="summary_general">1) Otras zonas</summary>
 
                     <table class="data">
-                        <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                        <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                             <div style="display:flex;justify-content:space-around;align-items:center;">
                                 <p onclick="window.t1.showModal();" style="cursor: pointer;">Charcos</p>
                                 <p onclick="window.t2.showModal();" style="cursor: pointer;">Estanques</p>
@@ -633,7 +633,7 @@
                     <summary class="summary_general">2) Tu granja</summary>
 
                     <table class="data">
-                        <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                        <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                             <div style="display:flex;justify-content:space-around;align-items:center;">
                                 <p onclick="cambiar_lista(5,3)" style="cursor: pointer;">Área 1</p>
                                 <p onclick="cambiar_lista(6,3)" style="cursor: pointer;">Área 2</p>
@@ -642,7 +642,7 @@
                         </th></tr>
 
                         <tbody id="lista5" style="display: none;">
-                            <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                            <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                                 <div style="display:flex;justify-content:space-around;align-items:center;">
                                     <p onclick="window.t5.showModal();" style="cursor: pointer;">Área 1 - Río</p>
                                     <p onclick="window.t6.showModal();" style="cursor: pointer;">Área 1 - Océano</p>
@@ -651,7 +651,7 @@
                         </tbody>
 
                         <tbody id="lista6" style="display: none;">
-                            <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                            <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                                 <div style="display:flex;justify-content:space-around;align-items:center;">
                                     <p onclick="window.t7.showModal();" style="cursor: pointer;">Área 2 - Océano</p>
                                     <p onclick="window.t8.showModal();" style="cursor: pointer;">Área 2 - Lago</p>
@@ -661,7 +661,7 @@
                         </tbody>
 
                         <tbody id="lista7" style="display: none;">
-                            <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                            <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                                 <div style="display:flex;justify-content:space-around;align-items:center;">
                                     <p onclick="window.t10.showModal();" style="cursor: pointer;">Área 3 - Océano</p>
                                     <p onclick="window.t11.showModal();" style="cursor: pointer;">Área 3 - Lago</p>
@@ -1547,7 +1547,7 @@
                     <summary class="summary_general">3) Ciudad</summary>
 
                     <table class="data">
-                        <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                        <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                             <div style="display:flex;justify-content:space-around;align-items:center;">
                                 <p onclick="window.t13.showModal();" style="cursor: pointer;">Ciudad - Océano</p>
                                 <p onclick="window.t14.showModal();" style="cursor: pointer;">Ciudad - Río</p>
@@ -1750,7 +1750,7 @@
                     <summary class="summary_general">4) Isla de los pescadores</summary>
 
                     <table class="data">
-                        <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                        <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                             <div style="display:flex;justify-content:space-around;align-items:center;">
                                 <p onclick="window.t15.showModal();" style="cursor: pointer;">Isla de los pescadores - Océano</p>
                                 <p onclick="window.t16.showModal();" style="cursor: pointer;">Isla de los pescadores - Río</p>
@@ -1982,7 +1982,7 @@
                     <summary class="summary_general">5) Jardines</summary>
 
                     <table class="data">
-                        <tr><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
+                        <tr id="encabezado"><th style="background-color:#34d389; font-size: 1.2em; height: 4em; width: 42em;">
                             <div style="display:flex;justify-content:space-around;align-items:center;">
                                 <p onclick="window.t17.showModal();" style="cursor: pointer;">Pétalos de viento</p>
                                 <p onclick="window.t18.showModal();" style="cursor: pointer;">Sol Eterno</p>
