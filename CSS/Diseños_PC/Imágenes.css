@@ -26,27 +26,25 @@
 .right {
     float:right; 
     height:auto; 
-    margin: 1em 0 0 15px;
+    margin: 16px 0 0 20px;
     max-width:100%;
     border-radius:10px;
-    margin-left: 15px;
 }
 
 /* se crea la clase "left" para que se ocupe de posicionar la imagen a la izquierda*/
 .left {
     float:left; 
     height:auto; 
-    margin: 1em 20px 0 0;
+    margin: 16px 20px 0 0;
     max-width:100%;
     border-radius:10px;
-    margin-right: 15px;
 }
 
 /* se crea la clase "center" para que se ocupe de posicionar la imagen al centro*/
 .center {
     display:block;
     height:auto;
-    margin: 0px auto;
+    margin: 16px auto 0;
     max-width:100%;
     border-radius:10px;
 }
@@ -58,6 +56,12 @@
     max-width:100%; 	
     height:auto;
     aspect-ratio: attr(width) / attr(height);
+}
+
+.big_picture {
+    width: 835px;
+    height: 835px;
+    margin: 30px;
 }
 
 .img_perfil {
@@ -126,6 +130,16 @@
     justify-content: space-around;
 }
 
+.cont_craf, .cont_habi,.cont_lugares {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 1em 0; 
+    column-gap: 120px; 
+    row-gap: 2em;
+}
+
+
 /* se crea la clase "box_ganado" para que se ocupe de posicionar el contenido para el ganado*/
 .box_ganado {
     max-width: 270px;
@@ -178,9 +192,10 @@
 /* se crea la clase "box_menu" para que se ocupe de posicionar el contenido de las opciones*/
 .box_menu_lugares {
     max-width:210px;
-    height:auto; 
-    display:inline-block; 
-    margin:12px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
 }
 
 /* se crea la clase "box_otro" para que se ocupe de posicionar el contenido para las mascotas*/

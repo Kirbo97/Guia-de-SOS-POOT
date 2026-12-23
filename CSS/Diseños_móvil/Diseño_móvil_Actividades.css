@@ -10,7 +10,6 @@
     /* **************************** */
     /* #region Diseños Actividades  */
     /* **************************** */
-
     .cont_box_menu { 
         align-items: center !important;
         column-gap: 20px !important;
@@ -27,269 +26,370 @@
     }
     
     .box_menu a.hiper { font-size: 9px !important; }
+
+        /* ***************************** */
+        /* #region Lista de Actividades  */
+        /* ***************************** */
+            /* ***************** */
+            /* #region Cultivos  */
+            /* ***************** */
+
+            .pag_cult table tr th:nth-child(1), .pag_cult table tr th:nth-child(5),
+            .pag_cult table tr th:nth-child(6) {
+                width: auto !important;
+            }
+
+            .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
+            .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
+                font-size: 6px !important;
+            }
+
+            .pag_cult .lis_est_bot { margin: 8px auto !important; }
+
+            .pag_cult .lis_est_bot .data { margin-top: 0 !important; }
+
+            .pag_cult .data { margin-bottom: 0 !important; }
+
+            .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: 6px !important; }
+
+            /* #endregion */
+            /* ***************** */
+
+            /* ************** */
+            /* #region Pesca  */
+            /* ************** */
+            .pag_pesc table.list_pesc tbody[id] tr th { width: 50px !important; }
+
+            .pag_pesc dialog table tr th:nth-child(4) { width: auto !important; }
+
+            .pag_pesc dialog table tr th:nth-child(1) { width: 40px !important; }
+
+            .pag_pesc dialog table tr th:nth-child(2) { width: 50px !important; }
+
+            .pag_pesc dialog table tr th:nth-child(3) { width: 40px !important; }
+    
+            .pag_pesc dialog table tr td:nth-child(2),
+            .pag_pesc dialog table tr td:nth-child(3) { font-size: 6px !important; }
+
+            .pesc_guard tr th:nth-child(1) { width: 45px !important; }
+
+            .pesc_guard tr th:nth-child(4) { width: 50px !important; }
+
+            .pag_pesc table.pesc_guard tr td:nth-child(2) {
+                text-align: left !important;
+                font-size: 6px !important;
+            }
+
+            .pag_pesc table.pesc_guard tr td:nth-child(3) { font-size: 6px !important; }
+
+            .pesc_guard tr td:nth-child(4) img {
+                width: 22px !important;
+                height: 22px !important;
+            }
+            /* #endregion */
+            /* ************** */
+
+            /* **************** */
+            /* #region Minería  */
+            /* **************** */
+
+            .pag_min .center { margin: 8px auto 0 !important; }
+
+            .pag_min .mina_malos { margin: 8px auto 0 !important; }
+
+            .mina_malos .top_novato img,.mina_malos .top_inter img,.mina_malos .top_exper img {
+                width: 70px !important;
+                height: 60px !important;
+            }
+            /* #endregion */
+            /* **************** */
+
+            /* *************** */
+            /* #region Cocina  */
+            /* *************** */
+
+            .pag_coci table tr th:nth-child(1) { width: 15px !important; }
+
+            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: 6px !important; }
+
+            .div_ing { column-gap: 8px!important; }
+
+            /* #endregion */
+            /* **************** */
+
+            /* ************************* */
+            /* #region Diseños Animales  */
+            /* ************************* */
+
+            .cont_ani { 
+                margin: 0 !important; 
+                display: flex;
+                justify-content: space-between !important; 
+                flex-wrap: wrap !important;
+                row-gap: 5px !important;
+            }
+
+            .box_animales img { 
+                width: 65px !important;
+                height: 50px !important;
+                max-width:100% !important; 
+            }
+
+            .box_animales {
+                margin: 0 !important;
+                line-height: 0.9em !important;
+                display: flex !important;
+                flex-direction: column !important;
+                row-gap: 5px !important;
+            }
+
+            .box_animales a.hiper { font-size: 9px !important; }
+
+            .pag_anima .ini_otros img.screenshot { 
+                width: 160px !important;
+                height: 100px !important;
+            }
+
+            .pag_anima .data{ margin-top: 0 !important; }
+
+            .pag_anima table tr th:nth-child(1), .pag_anima table tr th:nth-child(2) { width: 40px !important; }
+                /* ************************** */
+                /* #region Lista de Animales  */
+                /* ************************** */
+                    /* ************************** */
+                    /* #region Diseños Gallinero  */
+                    /* ************************** */
+
+                    .cont_galli {
+                        justify-content: space-evenly !important;
+                        margin: 0 18px !important;
+                    }
+
+                    .box_gallinero { 
+                        max-width:70.99px !important;
+                        margin: 0 0 !important;
+                        line-height: 0.9em !important;
+                        row-gap: 5px !important;
+                    }
+
+                    .box_gallinero b, .box_gallinero span { font-size: 8px !important; }
+
+                    .box_gallinero span b { font-size: 9px !important; }
+                    /* #endregion */
+                    /* ************************** */
+
+                    /* *********************** */
+                    /* #region Diseños Ganado  */
+                    /* *********************** */
+
+                    .cont_gana {
+                        justify-content: space-evenly !important;
+                        margin: 0 !important;
+                        flex-wrap: wrap !important;
+                        row-gap: 8px !important;
+                        column-gap: 12px !important;
+                    }
+
+                    .box_ganado { 
+                        max-width:65px !important;
+                        margin: 0 0 !important;
+                        line-height: 0.9em !important;
+                        row-gap: 5px !important;
+                    }
+
+                    .box_ganado b, .box_ganado span { font-size: 8px !important; }
+
+                    .box_ganado span b { font-size: 9px !important; }
+
+                    .pag_ganado .data{ margin-top: 0 !important; }
+
+                    .pag_ganado table tr th:nth-child(1) { width: 50px !important; }
+                    /* #endregion */
+                    /* *********************** */
+
+                    /* ************************ */
+                    /* #region Diseños Establo  */
+                    /* ************************ */
+
+                    .cont_esta {
+                        justify-content: space-evenly !important;
+                        margin: 0 !important;
+                        flex-wrap: wrap !important;
+                        row-gap: 8px !important;
+                        column-gap: 12px !important;
+                    }
+
+                    .cont_esta .box_mascota {
+                        max-width: 52px !important;
+                        margin: 0 0 !important;
+                        line-height: 0.9em !important;
+                        row-gap: 5px !important;
+                    }
+
+                    .cont_esta .box_mascota b, .cont_esta .box_mascota span {
+                        font-size: 8px !important;
+                        line-height: 12px !important;
+                    }
+
+                    .cont_esta .box_mascota span b { font-size: 9px !important; }
+
+                    /* #endregion */
+                    /* ************************ */
+
+                    /* ************************* */
+                    /* #region Diseños Mascotas  */
+                    /* ************************* */
+
+                    .con_masc_tot {
+                        display: flex !important;
+                        flex-direction: column !important;
+                        row-gap: 8px !important;
+                    }
+
+                    .cont_masc {
+                        justify-content: space-evenly !important;
+                        margin: 0 !important;
+                        flex-wrap: wrap !important;
+                        row-gap: 8px !important;
+                        column-gap: 12px !important;
+                    }
+
+                    .cont_masc .box_mascota {
+                        max-width: 52px !important;
+                        margin: 0 0 !important;
+                        row-gap: 5px !important;
+                    }
+
+                    .cont_masc .box_mascota b, .cont_masc .box_mascota span {
+                        font-size: 8px !important;
+                        line-height: 12px !important;
+                    }
+
+                    .cont_masc .box_mascota span b { font-size: 9px !important; }
+                    /* #endregion */
+                    /* ************************* */
+                /* #endregion */
+                /* ************************** */
+            /* #endregion */
+            /* ************************* */
+
+            /* *************************** */
+            /* #region Diseños Reparación  */
+            /* *************************** */
+
+            .pag_repa .center { margin: 8px auto 0 !important; }
+
+            .pag_repa .img01  {
+                width: 255px !important;
+                height: 130px !important;
+            }
+
+            .pag_repa .cont_obj_inst {
+                row-gap: 5px !important;
+                column-gap: 8px !important;
+            }
+
+            .pag_repa table:nth-of-type(1) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(2) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(3) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(4) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(5) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(6) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(7) tr th:nth-child(1),
+            .pag_repa table:nth-of-type(9) tr th:nth-child(1) { width: 46px !important; }
+
+            .pag_repa table:nth-of-type(8) tr th:nth-child(1) { width: 35px !important; }
+
+            .pag_repa table:nth-of-type(1) tr th:nth-child(3),
+            .pag_repa table:nth-of-type(2) tr th:nth-child(3),
+            .pag_repa table:nth-of-type(3) tr th:nth-child(3),
+            .pag_repa table:nth-of-type(4) tr th:nth-child(3),
+            .pag_repa table:nth-of-type(5) tr th:nth-child(3) { width: 50px !important; }
+
+            .pag_repa table:nth-of-type(2) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(3) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(4) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(5) tr td:nth-child(3) { font-size: 6px !important; }
+
+            .pag_repa table:nth-of-type(8) tr:nth-child(2) td { font-size: 6px !important; }
+
+            .pag_repa .ini_otros .screenshot { max-width: 50% !important; }
+            /* #endregion */
+            /* *************************** */
+
+            /* ************************* */
+            /* #region Diseños Creación  */
+            /* ************************* */
+
+            .pag_crea .ini_otros .screenshot { max-width: 50% !important; }
+
+            .pag_crea .cont_craf {
+                row-gap: 7px !important;
+                column-gap: 10px !important;
+                margin: 8px 0 !important;
+            }
+
+            .pag_crea .cont_craf .screenshot { 
+                width: 60px !important;
+                height: 60px !important;
+            }
+
+            .pag_crea .cont_craf b { font-size: 8px !important; }
+
+            .pag_crea dialog tr th:nth-child(2),.pag_crea dialog tr th:nth-child(4) { width: 40px !important; }
+
+            .pag_crea .cont_obj_craf { column-gap: 23px !important; }
+
+            /* #endregion */
+            /* ************************* */
+
+            /* **************************** */
+            /* #region Diseños Habilidades  */
+            /* **************************** */
+            .pag_habi .ini_otros .screenshot { max-width: 50% !important; }
+
+            .pag_habi .cont_habi {
+                row-gap: 7px !important;
+                column-gap: 9px !important;
+                margin: 8px 0 !important;
+            }
+
+            .pag_habi .cont_habi .screenshot { 
+                width: 60px !important;
+                height: 60px !important;
+            }
+
+            .pag_habi .cont_habi b { font-size: 8px !important; }
+
+            .pag_habi dialog tr th:nth-child(1) { width: 20px !important; }
+
+            .pag_habi dialog tr th:nth-child(2) { width: 40px !important; }
+
+            .pag_habi dialog tr th:nth-child(3) { width: 60px !important; }
+
+            .pag_habi .cont_obj_habi { column-gap: 15px !important; }
+
+            .pag_habi .list_btn { 
+                margin: 8px 0 !important;
+                column-gap: 10px !important;
+                row-gap: 10px !important;
+            }
+
+            .pag_habi .list_btn .btn_ev_cand  {
+                font-size: 8px !important;
+                width: 110px !important;
+            }
+
+            /* #endregion */
+            /* ************************* */
+        /* #endregion */
+        /* ***************************** */
     /* #endregion */
     /* **************************** */
-
-    /* ***************** */
-    /* #region Cultivos  */
-    /* ***************** */
-
-    .pag_cult table tr th:nth-child(1), .pag_cult table tr th:nth-child(5),
-    .pag_cult table tr th:nth-child(6) {
-        width: auto !important;
-    }
-
-    .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
-    .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
-        font-size: 5.78px !important;
-    }
-
-    /* #endregion */
-    /* ***************** */
-
-    /* ************** */
-    /* #region Pesca  */
-    /* ************** */
-
-    .pag_pesc table.list_pesc tbody[id] tr th { width: 50px !important; }
-
-    .pag_pesc dialog table tr th:nth-child(4) { width: auto !important; }
-
-    .pag_pesc dialog table tr th:nth-child(1) { width: 40px !important; }
-
-    .pag_pesc dialog table tr th:nth-child(2) { width: 50px !important; }
-
-    .pag_pesc dialog table tr th:nth-child(3) { width: 40px !important; }
-
-
-    .pesc_guard tr th:nth-child(1) { width: 45px !important; }
-
-    .pesc_guard tr th:nth-child(4) { width: 50px !important; }
-
-    .pag_pesc table.pesc_guard tr td:nth-child(2) { text-align: left !important; }
-
-    .pesc_guard tr td:nth-child(4) img {
-        width: 22px !important;
-        height: 22px !important;
-    }
-
-    /* #endregion */
-    /* ************** */
-
-    /* **************** */
-    /* #region Minería  */
-    /* **************** */
-
-    .mina_malos .top_novato img,.mina_malos .top_inter img,.mina_malos .top_exper img {
-        width: 70px !important;
-        height: 60px !important;
-    }
-    /* #endregion */
-    /* **************** */
-
-    /* **************** */
-    /* #region Cocina  */
-    /* **************** */
-
-    .pag_coci table tr th:nth-child(1) { width: 15px !important; }
-
-    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: 6px !important; }
-
-    .div_ing { column-gap: 8px!important; }
-
-    /* #endregion */
-    /* **************** */
-
-    /* ************************* */
-    /* #region Diseños Animales  */
-    /* ************************* */
-
-    .cont_ani { 
-        margin: 0 !important; 
-        display: flex;
-        justify-content: space-between !important; 
-        flex-wrap: wrap !important;
-        row-gap: 5px !important;
-    }
-
-    .box_animales img { 
-        width: 65px !important;
-        height: 50px !important;
-        max-width:100% !important; 
-    }
-
-    .box_animales {
-        margin: 0 !important;
-        line-height: 0.9em !important;
-        display: flex !important;
-        flex-direction: column !important;
-        row-gap: 5px !important;
-    }
-
-    .box_animales a.hiper { font-size: 9px !important; }
-
-    .pag_anima .ini_otros img.screenshot { 
-        width: 160px !important;
-        height: 100px !important;
-    }
-
-    .pag_anima .data{ margin-top: 0 !important; }
-
-    .pag_anima table tr th:nth-child(1), .pag_anima table tr th:nth-child(2) { width: 40px !important; }
-    /* #endregion */
-    /* ************************* */
-
-    /* ************************** */
-    /* #region Diseños Gallinero  */
-    /* ************************** */
-
-    .cont_galli {
-        justify-content: space-evenly !important;
-        margin: 0 18px !important;
-    }
-    
-    .box_gallinero { 
-        max-width:70.99px !important;
-        margin: 0 0 !important;
-        line-height: 0.9em !important;
-        row-gap: 5px !important;
-    }
-
-    .box_gallinero b, .box_gallinero span { font-size: 8px !important; }
-
-    .box_gallinero span b { font-size: 9px !important; }
-    /* #endregion */
-    /* ************************** */
-
-    /* *********************** */
-    /* #region Diseños Ganado  */
-    /* *********************** */
-
-    .cont_gana {
-        justify-content: space-evenly !important;
-        margin: 0 !important;
-        flex-wrap: wrap !important;
-        row-gap: 8px !important;
-        column-gap: 12px !important;
-    }
-    
-    .box_ganado { 
-        max-width:65px !important;
-        margin: 0 0 !important;
-        line-height: 0.9em !important;
-        row-gap: 5px !important;
-    }
-
-    .box_ganado b, .box_ganado span { font-size: 8px !important; }
-
-    .box_ganado span b { font-size: 9px !important; }
-
-    .pag_ganado .data{ margin-top: 0 !important; }
-
-    .pag_ganado table tr th:nth-child(1) { width: 50px !important; }
-
-    /* #endregion */
-    /* *********************** */
-
-    /* ************************ */
-    /* #region Diseños Establo  */
-    /* ************************ */
-
-    .cont_esta {
-        justify-content: space-evenly !important;
-        margin: 0 !important;
-        flex-wrap: wrap !important;
-        row-gap: 8px !important;
-        column-gap: 12px !important;
-    }
-
-    .cont_esta .box_mascota {
-        max-width: 52px !important;
-        margin: 0 0 !important;
-        line-height: 0.9em !important;
-        row-gap: 5px !important;
-    }
-
-    .cont_esta .box_mascota b, .cont_esta .box_mascota span {
-        font-size: 8px !important;
-        line-height: 12px !important;
-    }
-
-    .cont_esta .box_mascota span b { font-size: 9px !important; }
-
-    /* #endregion */
-    /* ************************ */
-
-    /* ************************* */
-    /* #region Diseños Mascotas  */
-    /* ************************* */
-
-    .con_masc_tot {
-        display: flex !important;
-        flex-direction: column !important;
-        row-gap: 8px !important;
-    }
-
-    .cont_masc {
-        justify-content: space-evenly !important;
-        margin: 0 !important;
-        flex-wrap: wrap !important;
-        row-gap: 8px !important;
-        column-gap: 12px !important;
-    }
-
-    .cont_masc .box_mascota {
-        max-width: 52px !important;
-        margin: 0 0 !important;
-        row-gap: 5px !important;
-    }
-
-    .cont_masc .box_mascota b, .cont_masc .box_mascota span {
-        font-size: 8px !important;
-        line-height: 12px !important;
-    }
-
-    .cont_masc .box_mascota span b { font-size: 9px !important; }
-
-    /* #endregion */
-    /* ************************* */
-
-    /* *************************** */
-    /* #region Diseños Reparación  */
-    /* *************************** */
-
-    .pag_repa .center { margin: 8px auto 0 !important; }
-
-    .pag_repa .cont_obj_inst {
-        row-gap: 5px !important;
-        column-gap: 8px !important;
-    }
-
-    .pag_repa table:nth-of-type(1) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(2) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(3) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(4) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(5) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(6) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(7) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(9) tr th:nth-child(1) { width: 46px !important; }
-
-    .pag_repa table:nth-of-type(1) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(2) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(3) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(4) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(5) tr th:nth-child(3) { width: 50px !important; }
-
-    .pag_repa .ini_otros .screenshot { max-width: 70% !important; }
-
-    /* #endregion */
-    /* *************************** */
-    
 }
 
 /* defino que solo altere estos elementos cuando la pantalla del dispositivo sea un teléfono y que este en vertical*/
 @media screen and (max-width: 900px) and (orientation: landscape) {
-
     /* **************************** */
     /* #region Diseños Actividades  */
     /* ************************************** */
@@ -302,212 +402,245 @@
     .box_menu { max-width: 95px !important; }
     
     .box_menu a.hiper { font-size: 11px !important; }
+
+        /* ***************************** */
+        /* #region Lista de Actividades  */
+        /* ***************************** */
+            /* ***************** */
+            /* #region Cultivos  */
+            /* ***************** */
+            .pag_cult .data { margin: 0 auto !important; }
+
+            .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b,
+            .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
+            .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b,
+            .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: inherit !important; }
+
+            .pag_cult table tr td:nth-child(2) div, .pag_cult table tr td:nth-child(3) div { row-gap: 6px !important; }
+            /* #endregion */
+            /* ***************** */
+
+            /* ************** */
+            /* #region Pesca  */
+            /* ************** */
+            .pag_pesc table tr td div.td_objetos p, .pag_pesc table tr td div.td_objetos p b { font-size: inherit !important; }
+
+            .pag_pesc table.list_pesc tbody[id] tr td { width: 70px !important; }
+
+            .pag_pesc dialog table tr th:nth-child(2) { width: auto !important; }
+
+            .pag_pesc dialog table tr th:nth-child(3) { width: 60px !important; }
+    
+            .pag_pesc dialog table tr td:nth-child(2),
+            .pag_pesc dialog table tr td:nth-child(3) { font-size: inherit !important; }
+
+            .pesc_guard tr td:nth-child(4) img {
+                width: 35px !important;
+                height: 35px !important;
+            }
+
+            .pag_pesc table.pesc_guard tr td:nth-child(2),
+            .pag_pesc table.pesc_guard tr td:nth-child(3) { font-size: inherit !important; }
+
+            .pesc_guard tr th:nth-child(4) { width: 80px !important; }
+            /* #endregion */
+            /* ************** */
+
+            /* **************** */
+            /* #region Minería  */
+            /* **************** */
+            .pag_min .center { margin-top: 1em !important; }
+
+            .pag_min .mina_malos { margin-top: 1em !important; }
+
+            .pag_coci table tr th:nth-child(1) { width: inherit !important; }
+
+            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
+            /* #endregion */
+            /* **************** */
+
+            /* *************** */
+            /* #region Cocina  */
+            /* **************** */
+
+            .pag_coci table tr th:nth-child(1) { width: 20px !important; }
+
+            .pag_coci table tr th:nth-child(2) { width: 25px !important; }
+
+            .pag_coci table tr th:nth-child(3) { width: 35px !important; }
+
+            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
+
+            .div_ing { column-gap: 15px!important; }
+
+            /* #endregion */
+            /* *************** */
+
+            /* ************************* */
+            /* #region Diseños Animales  */
+            /* ************************* */
+            .box_animales img { 
+                width: 100px !important;
+                height: 70px !important;
+            }
+
+            .box_animales {
+                margin: 0 !important;
+                line-height: 0.9em !important;
+                display: flex !important;
+                flex-direction: column !important;
+                row-gap: 5px !important;
+            }
+
+            .box_animales a.hiper { font-size: 9px !important; }
+
+            .pag_anima .ini_otros img.screenshot { 
+                width: 210px !important;
+                height: 140px !important;
+            }
+
+            .pag_anima .data{ margin-top: 0 !important; }
+
+            .pag_anima table tr th:nth-child(1) { width: 40px !important; }
+
+            .pag_anima table tr th:nth-child(2) { width: 50px !important; }
+
+            .pag_anima table tr th:nth-child(3) { width: auto !important; }
+                /* ************************** */
+                /* #region Lista de Animales  */
+                /* ************************** */
+                    /* ************************** */
+                    /* #region Diseños Gallinero  */
+                    /* ************************** */
+                    .cont_galli {
+                        display: flex !important;
+                        justify-content: space-evenly !important;
+                        margin: 0 18px !important;
+                    }
+
+                    .box_gallinero { max-width: 82px !important; }
+
+                    .box_gallinero b, .box_gallinero span, .box_gallinero span b { font-size: inherit !important; }
+                    /* #endregion */
+                    /* ************************** */
+
+                    /* *********************** */
+                    /* #region Diseños Ganado  */
+                    /* *********************** */
+                    .cont_gana {
+                        row-gap: 10px !important;
+                        margin: 0 18px !important;
+                    }
+
+                    .box_ganado { max-width: 82px !important; }
+
+                    .box_ganado b, .box_ganado span, .box_ganado span b { font-size: inherit !important; }
+
+                    .pag_ganado table tr th:nth-child(1) { width: 90px !important; }
+                    /* #endregion */
+                    /* *********************** */
+
+                    /* ************************ */
+                    /* #region Diseños Establo  */
+                    /* ************************ */
+                    .cont_esta {
+                        row-gap: 10px !important;
+                        column-gap: 30px !important;
+                        margin: 0 18px !important;
+                    }
+
+                    .cont_esta .box_mascota { max-width: 98px !important; }
+
+                    .cont_esta .box_mascota b, .cont_esta .box_mascota span,
+                    .cont_esta .box_mascota span b {
+                        font-size: inherit !important;
+                        line-height: inherit !important;
+                    }
+                    /* #endregion */
+                    /* ************************ */
+
+                    /* ************************* */
+                    /* #region Diseños Mascotas  */
+                    /* ************************* */
+                    .cont_masc {
+                        row-gap: 10px !important;
+                        column-gap: 30px !important;
+                        margin: 0 18px !important;
+                    }
+
+                    .cont_masc .box_mascota { max-width: 98px !important; }
+
+                    .cont_masc .box_mascota b, .cont_masc .box_mascota span,
+                    .cont_masc .box_mascota span b {
+                        font-size: inherit !important;
+                        line-height: inherit !important;
+                    }
+                    /* #endregion */
+                    /* ************************* */
+                /* #endregion */
+                /* ************************** */
+            /* #endregion */
+            /* ************************* */
+
+            /* *************************** */
+            /* #region Diseños Reparación  */
+            /* *************************** */
+            .pag_repa .center { margin-top: 1em !important; }
+
+            .pag_repa .img01  {
+                width: 355px !important;
+                height: 200px !important;
+            }
+
+            .pag_repa table:nth-of-type(2) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(3) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(4) tr td:nth-child(3),
+            .pag_repa table:nth-of-type(5) tr td:nth-child(3) { font-size: inherit !important; }
+
+            .pag_repa table:nth-of-type(8) tr:nth-child(2) td { font-size: inherit !important; }
+
+            .pag_repa table:nth-of-type(8) tr th:nth-child(1) { width: inherit !important; }
+
+            .pag_repa .cont_obj_inst {
+                row-gap: 7px !important;
+                column-gap: 30px !important;
+            }
+
+            .pag_repa .ini_otros .screenshot { max-width: 60% !important; }
+            /* #endregion */
+            /* *************************** */
+
+            /* ************************* */
+            /* #region Diseños Creación  */
+            /* ************************* */
+            .pag_habi .cont_habi {
+                column-gap: 25px !important;
+                margin-top: 1em !important;
+            }
+
+            .pag_habi .cont_habi b { font-size: inherit !important; }
+
+            .pag_habi dialog tr th:nth-child(1) { width: 20px !important; }
+
+            .pag_habi dialog tr th:nth-child(2) { width: 60px !important; }
+
+            .pag_habi dialog tr th:nth-child(3) { width: 100px !important; }
+
+            .pag_habi .cont_obj_habi { column-gap: 35px !important; }
+
+            .pag_habi .list_btn { 
+                margin: 1em 0 !important;
+                column-gap: 18px !important;
+            }
+
+            .pag_habi .list_btn .btn_ev_cand  {
+                font-size: inherit !important;
+                width: 130px !important;
+            }
+            /* #endregion */
+            /* ************************* */
+        /* #endregion */
+        /* ***************************** */
     /* #endregion */
     /* **************************** */
-
-    /* ***************** */
-    /* #region Cultivos  */
-    /* ***************** */
-
-    .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b { font-size: inherit !important; }
-    
-    .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
-    .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b {
-        font-size: inherit !important;
-    }
-
-    .pag_cult table tr td:nth-child(2) div, .pag_cult table tr td:nth-child(3) div { row-gap: 6px !important; }
-
-    /* #endregion */
-    /* ***************** */
-
-    /* ************** */
-    /* #region Pesca  */
-    /* ************** */
-
-    .pag_pesc table tr td div.td_objetos p, .pag_pesc table tr td div.td_objetos p b { font-size: inherit !important; }
-
-    .pag_pesc table.list_pesc tbody[id] tr td { width: 70px !important; }
-
-    .pag_pesc dialog table tr th:nth-child(2) { width: auto !important; }
-
-    .pag_pesc dialog table tr th:nth-child(3) { width: 60px !important; }
-
-    .pesc_guard tr td:nth-child(4) img {
-        width: 35px !important;
-        height: 35px !important;
-    }
-
-    .pesc_guard tr th:nth-child(4) { width: 80px !important; }
-
-    /* #endregion */
-    /* ************** */
-
-    /* **************** */
-    /* #region Minería  */
-    /* **************** */
-
-    .pag_coci table tr th:nth-child(1) { width: inherit !important; }
-
-    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
-
-    /* #endregion */
-    /* **************** */
-
-    /* **************** */
-    /* #region Cocina  */
-    /* **************** */
-
-    .pag_coci table tr th:nth-child(1) { width: 20px !important; }
-
-    .pag_coci table tr th:nth-child(2) { width: 25px !important; }
-
-    .pag_coci table tr th:nth-child(3) { width: 35px !important; }
-
-    .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
-
-    .div_ing { column-gap: 15px!important; }
-
-    /* #endregion */
-    /* **************** */
-
-    /* ************************* */
-    /* #region Diseños Animales  */
-    /* ************************* */
-
-    .box_animales img { 
-        width: 100px !important;
-        height: 70px !important;
-    }
-
-    .box_animales {
-        margin: 0 !important;
-        line-height: 0.9em !important;
-        display: flex !important;
-        flex-direction: column !important;
-        row-gap: 5px !important;
-    }
-
-    .box_animales a.hiper { font-size: 9px !important; }
-
-    .pag_anima .ini_otros img.screenshot { 
-        width: 160px !important;
-        height: 100px !important;
-    }
-
-    .pag_anima .data{ margin-top: 0 !important; }
-
-    .pag_anima table tr th:nth-child(1) { width: 40px !important; }
-
-    .pag_anima table tr th:nth-child(2) { width: 50px !important; }
-
-    .pag_anima table tr th:nth-child(3) { width: auto !important; }
-    /* #endregion */
-    /* ************************* */
-
-    /* ************************** */
-    /* #region Diseños Gallinero  */
-    /* ************************** */
-
-    .cont_galli {
-        display: flex !important;
-        justify-content: space-evenly !important;
-        margin: 0 18px !important;
-    }
-    
-    .box_gallinero { max-width: 82px !important; }
-
-    .box_gallinero b, .box_gallinero span, .box_gallinero span b { font-size: inherit !important; }
-
-    
-    /* #endregion */
-    /* ************************** */
-
-    /* *********************** */
-    /* #region Diseños Ganado  */
-    /* *********************** */
-
-    .cont_gana {
-        row-gap: 10px !important;
-        margin: 0 18px !important;
-    }
-    
-    .box_ganado { max-width: 82px !important; }
-
-    .box_ganado b, .box_ganado span, .box_ganado span b { font-size: inherit !important; }
-
-    .pag_ganado table tr th:nth-child(1) { width: 90px !important; }
-
-    /* #endregion */
-    /* *********************** */
-
-    /* ************************ */
-    /* #region Diseños Establo  */
-    /* ************************ */
-
-    .cont_esta {
-        row-gap: 10px !important;
-        column-gap: 30px !important;
-        margin: 0 18px !important;
-    }
-
-    .cont_esta .box_mascota { max-width: 98px !important; }
-
-    .cont_esta .box_mascota b, .cont_esta .box_mascota span,
-    .cont_esta .box_mascota span b {
-        font-size: inherit !important;
-        line-height: inherit !important;
-    }
-
-    /* #endregion */
-    /* ************************ */
-
-    /* ************************* */
-    /* #region Diseños Mascotas  */
-    /* ************************* */
-
-    .cont_masc {
-        row-gap: 10px !important;
-        column-gap: 30px !important;
-        margin: 0 18px !important;
-    }
-
-    .cont_masc .box_mascota { max-width: 98px !important; }
-
-    .cont_masc .box_mascota b, .cont_masc .box_mascota span,
-    .cont_masc .box_mascota span b {
-        font-size: inherit !important;
-        line-height: inherit !important;
-    }
-
-    /* #endregion */
-    /* ************************ */
-
-    /* *************************** */
-    /* #region Diseños Reparación  */
-    /* *************************** */
-
-    .pag_repa .img01 {
-        width: 360px  !important;
-        height: 170px !important;
-    }
-
-    .pag_repa .cont_obj_inst { column-gap: 30px !important; }
-
-    .pag_repa table:nth-of-type(1) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(2) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(3) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(4) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(5) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(6) tr th:nth-child(1),
-    .pag_repa table:nth-of-type(7) tr th:nth-child(1) { width: 90px !important; }
-
-    .pag_repa table:nth-of-type(1) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(2) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(3) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(4) tr th:nth-child(3),
-    .pag_repa table:nth-of-type(5) tr th:nth-child(3) { width: 70px !important; }
-
-    /* #endregion */
-    /* *************************** */
 }

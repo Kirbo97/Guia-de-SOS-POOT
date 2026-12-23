@@ -50,10 +50,10 @@ b {
 }
 
 /* se indica que la clase "dinero" de la etiqueta "span" tendrá un tipo de letra */
-span.dinero{ font-weight: bold; }
+span.dinero, .sig_din { font-weight: bold; }
 
 /* se indica que la etiqueta "b" que esta dentro de la etiqueta "span" que tiene la clase "dinero" para que tenga negrilla amarilla para la letra G para referirse al dinero */
-span.dinero b{
+span.dinero b, .sig_din {
     color:rgb(225, 192, 4);
     font-size: 20px;
 }
@@ -260,9 +260,9 @@ details[open] > summary:first-of-type {
 
 details > summary:first-of-type { margin: 24px 0 4px 0; } /*Los details que están serrados */
 
-details[open] > .summary_h2_fin:first-of-type { margin-bottom: 0; }
-details[open] > .summary_general:first-of-type { margin-bottom: 0; }
-details[open] > .summary_general_fin:first-of-type { margin-bottom: 0; }
+details[open] > .summary_h2_fin:first-of-type { margin-bottom: 0 !important; }
+details[open] > .summary_general:first-of-type { margin-bottom: 0 !important; }
+details[open] > .summary_general_fin:first-of-type { margin-bottom: 0 !important; }
 
 .summary_general { 
     margin-top: 26px;

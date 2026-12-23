@@ -1,7 +1,7 @@
 /* ******************************************* */
 /*  Contenedores de los modales de lo modales  */
 /* ******************************************* */
-div.cont_duen, div.cont_craf, div.cont_hab, div.cont_herra, div.cont_maqui{
+div.cont_duen, div.cont_herra, div.cont_maqui{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-around;
