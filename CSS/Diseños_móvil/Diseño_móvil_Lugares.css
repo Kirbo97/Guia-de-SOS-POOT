@@ -10,6 +10,12 @@
     /* *********************** */
     /* #region Diseño Lugares  */
     /* *********************** */
+    :root { /* diseñado para le big_picture*/
+        --ancho: 300px;
+        --alto: 200px;
+    }
+
+
     .pag_lugar .cont_lugares {
         margin: 8px 0 !important;
         column-gap: 20px !important;
@@ -27,8 +33,8 @@
     }
 
     .pag_lugar .cont_lugares .box_menu_lugares dialog .ini_otros dialog img.big_picture { 
-        width: 300px !important;
-        height: 200px !important;
+        width: var(--ancho) !important;
+        height: var(--alto) !important;
         margin: 20px !important;
     }
 
@@ -48,9 +54,76 @@
             /* ************************ */
             /* #region Diseño de Museo  */
             /* ************************ */
+            .pag_museo .ini_otros img.screenshot {
+                width: 140px !important;
+                height: 90px !important;
+            }
 
+            .pag_museo .ini_otros dialog img.big_picture { 
+                width: var(--ancho) !important;
+                height: var(--alto) !important;
+                margin: 20px !important;
+            }
+
+            .pag_museo img.center {
+                width: 260px !important;
+                height: 140px !important;
+            }
+
+            .pag_museo table:nth-of-type(1) tr td { font-size: 6px !important; }
+
+            .pag_museo details:nth-of-type(1) table tr th:nth-child(1) { width: 20px !important; }
+            .pag_museo details:nth-of-type(1) table tr th:nth-child(2) { width: 25px !important; }
+
+            .pag_museo details:nth-of-type(2) table tr td:nth-child(5) img {
+                width: 20px !important;
+                height: 20px !important;
+            }
+
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(1) { width: 100px !important; }
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(1) { width: 80px !important; }
+
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(2),
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(3),
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(2),
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(3) { width: 40px !important; }
+
+            .pag_museo section details.esp table tr th:nth-child(1) { width: 20px !important; }
+            .pag_museo section details.esp table tr th:nth-child(2) { width: 40px !important; }
+            .pag_museo section details.esp table tr th:nth-child(3) { width: 30px !important; }
             /* #endregion */
             /* ************************ */
+
+            /* ************************** */
+            /* #region Diseño de Mascota  */
+            /* ************************** */
+            .pag_tien_anim .ini_otros img.screenshot {
+                width: 140px !important;
+                height: 90px !important;
+            }
+
+            .pag_tien_anim .ini_otros dialog img.big_picture { 
+                width: var(--ancho) !important;
+                height: var(--alto) !important;
+                margin: 20px !important;
+            }
+
+            .pag_tien_anim table:nth-of-type(1) tr td { font-size: 6px !important; }
+
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(1) { width: 35px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(2) { width: 140px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(3) { width: 30px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(4) { width: 90px !important; }
+
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(1) { width: 160px !important; }
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(2) { width: 40px !important; }
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(3) { width: 100px !important; }
+
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(1) { width: 60px !important; }
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(2) { width: 40px !important; }
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(3) { width: auto !important; }
+            /* #endregion */
+            /* ************************** */
 
         /* #endregion */
         /* ************************* */
@@ -64,6 +137,11 @@
     /* *********************** */
     /* #region Diseño Lugares  */
     /* *********************** */
+    :root { /* diseñado para le big_picture*/
+        --ancho: 500px;
+        --alto: 300px;
+    }
+
     .pag_lugar .cont_lugares { margin: 1em 0 !important; }
 
     .pag_lugar .cont_lugares .box_menu_lugares img.screenshot { width: 120px !important; }
@@ -73,9 +151,9 @@
         height: 110px !important;
     }
 
-    .pag_lugar .cont_lugares .box_menu_lugares dialog .ini_otros dialog img.big_picture { 
-        width: 500px !important;
-        height: 300px !important;
+    .pag_lugar .cont_lugares .box_menu_lugares dialog .ini_otros dialog img.big_picture {
+        width: var(--ancho) !important;
+        height: var(--alto) !important;
     }
 
     .cont_niv_lug { margin: inherit 0 !important; }
@@ -94,9 +172,74 @@
             /* ************************ */
             /* #region Diseño de Museo  */
             /* ************************ */
+            .pag_museo .ini_otros img.screenshot {
+                width: 240px !important;
+                height: 120px !important;
+            }
 
+            .pag_museo .ini_otros dialog img.big_picture {
+                width: var(--ancho) !important;
+                height: var(--alto) !important;
+            }
+
+            .pag_museo img.center {
+                width: 380px !important;
+                height: 220px !important;
+            }
+
+            .pag_museo table:nth-of-type(1) tr td { font-size: inherit !important; }
+
+            .pag_museo details:nth-of-type(1) table tr th:nth-child(1) { width: 30px !important; }
+            .pag_museo details:nth-of-type(1) table tr th:nth-child(2) { width: 30px !important; }
+
+            .pag_museo details:nth-of-type(2) table tr td:nth-child(5) img {
+                width: 30px !important;
+                height: 30px !important;
+            }
+
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(1),
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(1) { width: 140px !important; }
+
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(2),
+            .pag_museo details:nth-of-type(3) table tr th:nth-child(3),
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(2),
+            .pag_museo details:nth-of-type(4) table tr th:nth-child(3) { width: auto  !important; }
+
+            .pag_museo section details.esp table tr th:nth-child(1) { width: 30px !important; }
+            .pag_museo section details.esp table tr th:nth-child(2) { width: 60px !important; }
+            .pag_museo section details.esp table tr th:nth-child(3) { width: 50px !important; }
             /* #endregion */
             /* ************************ */
+
+            /* ************************** */
+            /* #region Diseño de Mascota  */
+            /* ************************** */
+            .pag_tien_anim .ini_otros img.screenshot {
+                width: 180px !important;
+                height: 110px !important;
+            }
+
+            .pag_tien_anim .ini_otros dialog img.big_picture {
+                width: var(--ancho) !important;
+                height: var(--alto) !important;
+            }
+
+            .pag_tien_anim table:nth-of-type(1) tr td { font-size: inherit !important; }
+
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(1) { width: 60px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(2) { width: 220px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(3) { width: 50px !important; }
+            .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(4) { width: 140px !important; }
+
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(1) { width: 260px !important; }
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(2) { width: 60px !important; }
+            .pag_tien_anim details:nth-of-type(2) table tr th:nth-child(3) { width: 200px !important; }
+
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(1) { width: 90px !important; }
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(2) { width: 70px !important; }
+            .pag_tien_anim details:nth-of-type(3) table tr th:nth-child(3) { width: auto !important; }
+            /* #endregion */
+            /* ************************** */
 
         /* #endregion */
         /* ************************* */
