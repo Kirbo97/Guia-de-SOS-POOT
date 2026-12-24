@@ -356,7 +356,7 @@
             }
 
             /* #endregion */
-            /* ************************* */
+            /* **************************** */
         /* #endregion */
         /* ***************************** */
     /* #endregion */
@@ -367,11 +367,11 @@
 @media screen and (max-width: 900px) and (orientation: landscape) {
     /* **************************** */
     /* #region Diseños Actividades  */
-    /* ************************************** */
+    /* **************************** */
 
     .cont_box_menu { 
         padding: 0 5px !important;
-        column-gap: 25px !important;
+        column-gap: 27px !important;
     }
 
     .box_menu { max-width: 95px !important; }
@@ -569,6 +569,29 @@
             /* ************************* */
             /* #region Diseños Creación  */
             /* ************************* */
+
+            .pag_crea .ini_otros .screenshot { max-width: 40% !important; }
+
+            .pag_crea .cont_craf {
+                column-gap: 20px !important;
+            }
+
+            .pag_crea .cont_craf .screenshot { 
+                width: 70px !important;
+                height: 70px !important;
+            }
+
+            .pag_crea dialog tr th:nth-child(2),.pag_crea dialog tr th:nth-child(4) { width: 40px !important; }
+
+            .pag_crea .cont_obj_craf { column-gap: 23px !important; }
+
+            /* #endregion */
+            /* ************************* */
+
+            /* **************************** */
+            /* #region Diseños Habilidades  */
+            /* **************************** */
+            /* **************************** */
             .pag_habi .cont_habi {
                 column-gap: 25px !important;
                 margin-top: 1em !important;
@@ -589,7 +612,7 @@
 
             .pag_habi .list_btn .btn_ev_cand  { width: 130px !important; }
             /* #endregion */
-            /* ************************* */
+            /* **************************** */
         /* #endregion */
         /* ***************************** */
     /* #endregion */

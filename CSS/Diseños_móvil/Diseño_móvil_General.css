@@ -9,6 +9,11 @@
 
     :root { --tamaño-texto: 8px; }
 
+    :root { /* diseñado para le big_picture*/
+        --ancho: 300px;
+        --alto: 200px;
+    }
+
     /* ************************ */
     /* #region Diseños del nav  */
     /* ************************ */
@@ -135,8 +140,9 @@
     .modal_tit{ margin-top: 11px !important; }
 
     .modal_margen { padding: 0 34px 0 18px !important; }
-    
 
+    dialog img.big_picture {  margin: 20px !important; }
+    
     /* #endregion */
     /* *************************** */
 
@@ -208,6 +214,11 @@
 @media screen and (max-width: 900px) and (orientation: landscape) {
 
     :root { --tamaño-texto: 10px; }
+
+    :root { /* diseñado para le big_picture*/
+        --ancho: 500px;
+        --alto: 300px;
+    }
 
     /* ************************ */
     /* #region Diseños del nav  */
@@ -320,4 +331,11 @@
 
     /* #endregion */
     /* ************************** */
+
+    /* *************************** */
+    /* #region Diseños de Modales  */
+    /* *************************** */
+    dialog img.big_picture {  margin: 20px !important; }
+    /* #endregion */
+    /* *************************** */
 }
