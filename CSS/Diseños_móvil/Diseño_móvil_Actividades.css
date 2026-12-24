@@ -50,8 +50,6 @@
 
             .pag_cult .data { margin-bottom: 0 !important; }
 
-            .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: 6px !important; }
-
             /* #endregion */
             /* ***************** */
 
@@ -67,20 +65,12 @@
             .pag_pesc dialog table tr th:nth-child(2) { width: 50px !important; }
 
             .pag_pesc dialog table tr th:nth-child(3) { width: 40px !important; }
-    
-            .pag_pesc dialog table tr td:nth-child(2),
-            .pag_pesc dialog table tr td:nth-child(3) { font-size: 6px !important; }
 
             .pesc_guard tr th:nth-child(1) { width: 45px !important; }
 
             .pesc_guard tr th:nth-child(4) { width: 50px !important; }
 
-            .pag_pesc table.pesc_guard tr td:nth-child(2) {
-                text-align: left !important;
-                font-size: 6px !important;
-            }
-
-            .pag_pesc table.pesc_guard tr td:nth-child(3) { font-size: 6px !important; }
+            .pag_pesc table.pesc_guard tr td:nth-child(2) { text-align: left !important; }
 
             .pesc_guard tr td:nth-child(4) img {
                 width: 22px !important;
@@ -110,9 +100,7 @@
 
             .pag_coci table tr th:nth-child(1) { width: 15px !important; }
 
-            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: 6px !important; }
-
-            .div_ing { column-gap: 8px!important; }
+            .div_ing { column-gap: 8px !important; }
 
             /* #endregion */
             /* **************** */
@@ -142,8 +130,6 @@
                 flex-direction: column !important;
                 row-gap: 5px !important;
             }
-
-            .box_animales a.hiper { font-size: 9px !important; }
 
             .pag_anima .ini_otros img.screenshot { 
                 width: 160px !important;
@@ -306,13 +292,6 @@
             .pag_repa table:nth-of-type(4) tr th:nth-child(3),
             .pag_repa table:nth-of-type(5) tr th:nth-child(3) { width: 50px !important; }
 
-            .pag_repa table:nth-of-type(2) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(3) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(4) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(5) tr td:nth-child(3) { font-size: 6px !important; }
-
-            .pag_repa table:nth-of-type(8) tr:nth-child(2) td { font-size: 6px !important; }
-
             .pag_repa .ini_otros .screenshot { max-width: 50% !important; }
             /* #endregion */
             /* *************************** */
@@ -333,8 +312,6 @@
                 width: 60px !important;
                 height: 60px !important;
             }
-
-            .pag_crea .cont_craf b { font-size: 8px !important; }
 
             .pag_crea dialog tr th:nth-child(2),.pag_crea dialog tr th:nth-child(4) { width: 40px !important; }
 
@@ -358,8 +335,6 @@
                 width: 60px !important;
                 height: 60px !important;
             }
-
-            .pag_habi .cont_habi b { font-size: 8px !important; }
 
             .pag_habi dialog tr th:nth-child(1) { width: 20px !important; }
 
@@ -411,10 +386,10 @@
             /* ***************** */
             .pag_cult .data { margin: 0 auto !important; }
 
-            .pag_cult table tr td:nth-child(1) p, .pag_cult table tr td:nth-child(1) p b,
             .pag_cult table tr td:nth-child(2) p, .pag_cult table tr td:nth-child(3) p,
-            .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b,
-            .pag_cult table tr td:nth-child(5), .pag_cult table tr td:nth-child(6) { font-size: inherit !important; }
+            .pag_cult table tr td:nth-child(2) p b, .pag_cult table tr td:nth-child(3) p b { 
+                font-size: inherit !important; 
+            }
 
             .pag_cult table tr td:nth-child(2) div, .pag_cult table tr td:nth-child(3) div { row-gap: 6px !important; }
             /* #endregion */
@@ -430,17 +405,11 @@
             .pag_pesc dialog table tr th:nth-child(2) { width: auto !important; }
 
             .pag_pesc dialog table tr th:nth-child(3) { width: 60px !important; }
-    
-            .pag_pesc dialog table tr td:nth-child(2),
-            .pag_pesc dialog table tr td:nth-child(3) { font-size: inherit !important; }
 
             .pesc_guard tr td:nth-child(4) img {
                 width: 35px !important;
                 height: 35px !important;
             }
-
-            .pag_pesc table.pesc_guard tr td:nth-child(2),
-            .pag_pesc table.pesc_guard tr td:nth-child(3) { font-size: inherit !important; }
 
             .pesc_guard tr th:nth-child(4) { width: 80px !important; }
             /* #endregion */
@@ -452,10 +421,6 @@
             .pag_min .center { margin-top: 1em !important; }
 
             .pag_min .mina_malos { margin-top: 1em !important; }
-
-            .pag_coci table tr th:nth-child(1) { width: inherit !important; }
-
-            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
             /* #endregion */
             /* **************** */
 
@@ -468,8 +433,6 @@
             .pag_coci table tr th:nth-child(2) { width: 25px !important; }
 
             .pag_coci table tr th:nth-child(3) { width: 35px !important; }
-
-            .pag_coci table tr td:nth-child(1),.pag_coci table tr td:nth-child(3) { font-size: inherit !important; }
 
             .div_ing { column-gap: 15px!important; }
 
@@ -592,13 +555,6 @@
                 height: 200px !important;
             }
 
-            .pag_repa table:nth-of-type(2) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(3) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(4) tr td:nth-child(3),
-            .pag_repa table:nth-of-type(5) tr td:nth-child(3) { font-size: inherit !important; }
-
-            .pag_repa table:nth-of-type(8) tr:nth-child(2) td { font-size: inherit !important; }
-
             .pag_repa table:nth-of-type(8) tr th:nth-child(1) { width: inherit !important; }
 
             .pag_repa .cont_obj_inst {
@@ -618,8 +574,6 @@
                 margin-top: 1em !important;
             }
 
-            .pag_habi .cont_habi b { font-size: inherit !important; }
-
             .pag_habi dialog tr th:nth-child(1) { width: 20px !important; }
 
             .pag_habi dialog tr th:nth-child(2) { width: 60px !important; }
@@ -633,10 +587,7 @@
                 column-gap: 18px !important;
             }
 
-            .pag_habi .list_btn .btn_ev_cand  {
-                font-size: inherit !important;
-                width: 130px !important;
-            }
+            .pag_habi .list_btn .btn_ev_cand  { width: 130px !important; }
             /* #endregion */
             /* ************************* */
         /* #endregion */

@@ -96,26 +96,6 @@
         line-height: 12px !important;
     }
 
-    .data #encabezado th, .data th, #list_hamb p { font-size: calc(var(--tamaño-texto) - 1px) !important; }
-
-    .data td, .data td p, .data td p b, .data a{ 
-        font-size: var(--tamaño-texto) !important; 
-        text-align: center !important;
-        line-height: 12px !important;
-    }
-
-    .data .td_dinero, .data .td_neutro {
-        text-align: center !important;
-        font-size: 6px !important; 
-    }
-
-    .data td li.gustos::before { padding-right: 2px !important; }
-    
-    .data td img, .data th img {
-        width: 29px !important; 
-        height: 29px !important;
-    }
-
     #estación p { font-size: 0.7em !important; } /* Es el encabezado de la estación  */
 
     #bot_scr { padding: 0 5px !important; }
@@ -135,6 +115,8 @@
     .right, .left { margin-top: 8px !important ; }
 
     .btn_scroll{ font-size: 16px !important; }
+
+    .hiper:-webkit-any-link, b.enla { font-size: 8.5px !important; }
     /* #endregion */
     /* ************************** */
 
@@ -163,6 +145,26 @@
     /* ************************** */
 
     .data { margin:10px auto !important; }
+
+    .data #encabezado th, .data th, #list_hamb p { font-size: calc(var(--tamaño-texto) - 1px) !important; }
+
+    .data td, .data td p, .data td p b, .data a { 
+        font-size: calc(var(--tamaño-texto) - 2px) !important; 
+        text-align: center !important;
+        line-height: 12px !important;
+    }
+
+    .data .td_dinero, .data .td_neutro {
+        text-align: center !important;
+        font-size: calc(var(--tamaño-texto) - 2px) !important;
+    }
+
+    .data td li.gustos::before { padding-right: 2px !important; }
+    
+    .data td img, .data th img {
+        width: 29px !important; 
+        height: 29px !important;
+    }
 
     main .lis_est_bot { 
         flex-direction: column-reverse !important; 
@@ -279,12 +281,23 @@
     }
 
     .btn_scroll{ font-size: inherit !important; }
+
+    .hiper:-webkit-any-link, b.enla { font-size: inherit !important; }
+
+
+
+
+
     /* #endregion */
     /* ************************** */
 
     /* ************************** */
     /* #region Diseños de Tablas  */
     /* ************************** */
+
+    .data td, .data td p, .data td p b, .data a { font-size: var(--tamaño-texto) !important; }
+
+    .data .td_dinero, .data .td_dinero b, .data .td_neutro { font-size: var(--tamaño-texto) !important; }
 
     main .lis_est_bot { flex-direction: row !important; }
 
@@ -304,11 +317,6 @@
     }
 
     div.cont_objetos { column-gap: 40px !important; }
-
-
-    .td_dinero, .td_dinero b { font-size: inherit !important; }
-
-    .data .td_dinero, .data .td_neutro { font-size: inherit !important; }
 
     /* #endregion */
     /* ************************** */

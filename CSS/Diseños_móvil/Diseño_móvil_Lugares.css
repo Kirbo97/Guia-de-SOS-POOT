@@ -15,10 +15,9 @@
         --alto: 200px;
     }
 
-
     .pag_lugar .cont_lugares {
         margin: 8px 0 !important;
-        column-gap: 20px !important;
+        column-gap: 18px !important;
         row-gap: 10px !important;
     }
 
