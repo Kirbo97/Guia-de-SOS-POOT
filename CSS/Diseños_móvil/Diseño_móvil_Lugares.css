@@ -38,22 +38,23 @@
     .pag_lugar dialog table tr th:nth-child(2) { width: 40px !important; }
     .pag_lugar dialog table tr th:nth-child(3) { width: 200px !important; }
 
+    .ini_otros img.screenshot {
+        width: 140px !important;
+        height: 90px !important;
+        margin-bottom: 8px;
+    }
+
+    #modal1 img.big_picture { 
+        width: var(--ancho) !important;
+        height: var(--alto) !important;
+    }
+
         /* ************************* */
         /* #region Lista de Lugares  */
         /* ************************* */
             /* ************************ */
             /* #region Diseño de Museo  */
             /* ************************ */
-            .pag_museo .ini_otros img.screenshot {
-                width: 140px !important;
-                height: 90px !important;
-            }
-
-            .pag_museo .ini_otros dialog img.big_picture { 
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
-
             .pag_museo img.center {
                 width: 260px !important;
                 height: 140px !important;
@@ -84,15 +85,6 @@
             /* ********************************** */
             /* #region Diseño de Tienda Animales  */
             /* ********************************** */
-            .pag_tien_anim .ini_otros img.screenshot {
-                width: 140px !important;
-                height: 90px !important;
-            }
-
-            .pag_tien_anim .ini_otros dialog img.big_picture { 
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
 
             .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(1) { width: 35px !important; }
             .pag_tien_anim details:nth-of-type(1) table tr th:nth-child(2) { width: 140px !important; }
@@ -112,16 +104,6 @@
             /* ****************************** */
             /* #region Diseño de Restaurante  */
             /* ****************************** */
-            .pag_restaurante .ini_otros img.screenshot {
-                width: 140px !important;
-                height: 90px !important;
-            }
-
-            .pag_restaurante .ini_otros dialog img.big_picture {
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
-
             .pag_restaurante details table tr th:nth-child(1) { width: 50px !important; }
             .pag_restaurante details table tr th:nth-child(2) { width: 40px !important; }
             .pag_restaurante details table tr th:nth-child(3) { width: 30px !important; }
@@ -132,16 +114,6 @@
             /* **************************** */
             /* #region Diseño de Santuario  */
             /* **************************** */
-            .pag_sant .ini_otros img.screenshot {
-                width: 140px !important;
-                height: 90px !important;
-            }
-
-            .pag_sant .ini_otros dialog img.big_picture {
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
-
             .pag_sant table tr th:nth-child(1) { width: 20px !important; }
             .pag_sant table tr th:nth-child(3) { width: 40px !important; }
             /* #endregion */
@@ -180,21 +152,23 @@
     .pag_lugar dialog table tr th:nth-child(2) { width: 60px !important; }
     .pag_lugar dialog table tr th:nth-child(3) { width: 350px !important; }
 
+    .ini_otros img.screenshot {
+        width: 240px !important;
+        height: 120px !important;
+        margin-bottom: 8px;
+    }
+
+    #modal1 img.big_picture { 
+        width: var(--ancho) !important;
+        height: var(--alto) !important;
+    }
+
         /* ************************* */
         /* #region Lista de Lugares  */
         /* ************************* */
             /* ************************ */
             /* #region Diseño de Museo  */
             /* ************************ */
-            .pag_museo .ini_otros img.screenshot {
-                width: 240px !important;
-                height: 120px !important;
-            }
-
-            .pag_museo .ini_otros dialog img.big_picture { 
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
 
             .pag_museo img.center {
                 width: 380px !important;
@@ -228,15 +202,6 @@
             /* ********************************** */
             /* #region Diseño de Tienda Animales  */
             /* ********************************** */
-            .pag_tien_anim .ini_otros img.screenshot {
-                width: 180px !important;
-                height: 110px !important;
-            }
-
-            .pag_tien_anim .ini_otros dialog img.big_picture {
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
 
             .pag_tien_anim table:nth-of-type(1) tr td { font-size: inherit !important; }
 
@@ -258,15 +223,6 @@
             /* ****************************** */
             /* #region Diseño de Restaurante  */
             /* ****************************** */
-            .pag_restaurante .ini_otros img.screenshot {
-                width: 220px !important;
-                height: 140px !important;
-            }
-
-            .pag_restaurante .ini_otros dialog img.big_picture {
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
 
             .pag_restaurante details table tr th:nth-child(1) { width: 70px !important; }
             .pag_restaurante details table tr th:nth-child(2) { width: 50px !important; }
@@ -278,15 +234,8 @@
             /* **************************** */
             /* #region Diseño de Santuario  */
             /* **************************** */
-            .pag_sant .ini_otros img.screenshot {
-                width: 220px !important;
-                height: 140px !important;
-            }
-
-            .pag_sant .ini_otros dialog img.big_picture {
-                width: var(--ancho) !important;
-                height: var(--alto) !important;
-            }
+            .pag_sant table tr th:nth-child(1) { width: 30px !important; }
+            .pag_sant table tr th:nth-child(3) { width: 60px !important; }
             /* #endregion */
             /* **************************** */
 
